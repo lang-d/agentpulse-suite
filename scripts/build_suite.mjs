@@ -343,7 +343,9 @@ function buildHtmlPage({ title, desc, canonical, lang = "en", css, bundleJs, uiJ
   <meta property="og:description" content="${desc}">
   <meta property="og:type" content="website">
   <meta property="og:url" content="${canonical}">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="${SITE_URL}/assets/screenshot_01_hero_1280x800.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="${SITE_URL}/assets/screenshot_01_hero_1280x800.png">
   <script type="application/ld+json">${buildJsonLd(title, desc, canonical, isZh)}</script>
   <style>${css}</style>
 </head>
