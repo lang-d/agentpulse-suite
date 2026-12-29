@@ -1,0 +1,41 @@
+# AgentPulse Portable Suite v1.0.0
+
+**Four zero-dependency Office & API engines inside ONE portable single-file HTML (`218 KB`) + zero-dependency Node CLI.**
+
+Works completely offline (even double-clicked from `file://` on a USB drive or IT-locked corporate laptop) — **no browser extension install, no server uploads, no external CDNs, no monthly SaaS subscription**.
+
+- **Live Web Suite & Downloads**: https://lang-d.github.io/agentpulse-suite/
+- **中文专页**: https://lang-d.github.io/agentpulse-suite/offline-office-suite-zh.html
+- **Latest Release (HTML + ZIP + CLI)**: https://github.com/lang-d/agentpulse-suite/releases/latest
+- **All-Access Pro Lifetime Bundle (`$24.90` one-time, save 34%)**: https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk
+
+## What's Included
+
+| Engine | Input | Native Output | Standout Guarantee |
+| :--- | :--- | :--- | :--- |
+| **SlideSnap** | Markdown / AI outlines | Editable 16:9 PowerPoint (`.pptx`) | KPI cards, native `<a:tbl>` tables, code panels, speaker notes, 4 executive themes |
+| **TableSnap** | CSV, TSV, nested JSONL, Markdown tables | Multi-sheet Excel (`.xlsx`), UTF-8 BOM CSV, TSV, JSON | Preserves leading-zero SKUs (`004819`) & 18-digit order IDs (`123456789012345678`) as exact text |
+| **Chat2Office** | AI responses / Markdown with `$LaTeX$` | Editable Word (`.docx`) + Print/PDF view | Native double-click editable Word OMML equations (`<m:oMath>`), never blurry images |
+| **SpecSnap** | OpenAPI 3.x (JSON/YAML), Swagger 2.0, Postman v2.1 | Word API spec (`.docx`) + 4-sheet Excel QA matrix (`.xlsx`) | `Endpoints`, `Parameters`, `Responses`, `Schemas` sheets + client handover doc |
+
+## Zero-Dependency Node CLI (`Node >= 18`)
+
+```bash
+node cli/agentpulse-cli.mjs slides deck.md out.pptx --theme=navy
+node cli/agentpulse-cli.mjs excel  orders.csv out.xlsx
+node cli/agentpulse-cli.mjs word   notes.md out.docx --template=academic
+node cli/agentpulse-cli.mjs spec   openapi.json out_prefix
+```
+
+## Individual Companion Extensions & Web Apps
+
+- **SlideSnap**: [Web App](https://slidesnap.doushahelp.win/) · [VS Code](https://marketplace.visualstudio.com/items?itemName=agentpulsestudio.slidesnap-pptx) · [Individual Pro (`$14.90`)](https://www.creem.io/product/prod_2MrXJfu2EbZ429RIB7BkLB)
+- **TableSnap**: [Web App](https://tablesnap.doushahelp.win/) · [VS Code](https://marketplace.visualstudio.com/items?itemName=agentpulsestudio.tablesnap-xlsx) · [Individual Pro (`$12.90`)](https://www.creem.io/product/prod_79DNaxPBOszkiGXMWEFqNv)
+- **Chat2Office**: [Web App](https://chat2office.doushahelp.win/) · [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/ajikefgbneajdcgdaogkfiflieachjco) · [VS Code](https://marketplace.visualstudio.com/items?itemName=agentpulsestudio.chat2office-docx) · [Individual Pro (`$9.90`)](https://www.creem.io/product/prod_6ISWKwTudwTnpB5vGsYQwN)
+- **SpecSnap**: [Web App](https://lang-d.github.io/specsnap/) · [Included in All-Access Bundle (`$24.90`)](https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk)
+
+## Privacy & Pricing
+
+- **Free Daily Tier**: Real binary exports every day with zero account or credit card required.
+- **Pro Lifetime Key (`$24.90` once)**: Unlocks unlimited decks, rows, endpoints, and all Pro themes across Portable HTML, Web apps, Edge/Firefox extensions, and VS Code.
+- **Local-First Guarantee**: Documents never leave your device. The only outbound network request happens if you manually enter a license key to activate Pro via Creem's keyless client endpoint (`api.creem.io/v1/client/licenses/activate`).
