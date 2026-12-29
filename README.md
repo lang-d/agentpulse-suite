@@ -29,10 +29,11 @@ node cli/agentpulse-cli.mjs spec   openapi.json out_prefix
 
 ## Individual Companion Extensions & Web Apps
 
-- **SlideSnap**: [Web App](https://slidesnap.doushahelp.win/) · [VS Code](https://marketplace.visualstudio.com/items?itemName=agentpulsestudio.slidesnap-pptx) · [Individual Pro (`$14.90`)](https://www.creem.io/product/prod_2MrXJfu2EbZ429RIB7BkLB)
-- **TableSnap**: [Web App](https://tablesnap.doushahelp.win/) · [VS Code](https://marketplace.visualstudio.com/items?itemName=agentpulsestudio.tablesnap-xlsx) · [Individual Pro (`$12.90`)](https://www.creem.io/product/prod_79DNaxPBOszkiGXMWEFqNv)
-- **Chat2Office**: [Web App](https://chat2office.doushahelp.win/) · [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/ajikefgbneajdcgdaogkfiflieachjco) · [VS Code](https://marketplace.visualstudio.com/items?itemName=agentpulsestudio.chat2office-docx) · [Individual Pro (`$9.90`)](https://www.creem.io/product/prod_6ISWKwTudwTnpB5vGsYQwN)
+- **SlideSnap**: [Web App](https://slidesnap.doushahelp.win/) · [Edge (Live)](https://microsoftedge.microsoft.com/addons/detail/ebnaglgofhehjlhjbkelanbhbnkljkjp) · [VS Code](https://marketplace.visualstudio.com/items?itemName=agentpulsestudio.slidesnap-pptx) · [Individual Pro (`$14.90`)](https://www.creem.io/product/prod_2MrXJfu2EbZ429RIB7BkLB)
+- **TableSnap**: [Web App](https://tablesnap.doushahelp.win/) · [Edge (Live)](https://microsoftedge.microsoft.com/addons/detail/mgcbgaiglliaoaccajflippglcknllco) · [VS Code](https://marketplace.visualstudio.com/items?itemName=agentpulsestudio.tablesnap-xlsx) · [Individual Pro (`$12.90`)](https://www.creem.io/product/prod_79DNaxPBOszkiGXMWEFqNv)
+- **Chat2Office**: [Web App](https://chat2office.doushahelp.win/) · [Edge (Live)](https://microsoftedge.microsoft.com/addons/detail/ajikefgbneajdcgdaogkfiflieachjco) · [VS Code](https://marketplace.visualstudio.com/items?itemName=agentpulsestudio.chat2office-docx) · [Individual Pro (`$9.90`)](https://www.creem.io/product/prod_6ISWKwTudwTnpB5vGsYQwN)
 - **SpecSnap**: [Web App](https://lang-d.github.io/specsnap/) · [Included in All-Access Bundle (`$24.90`)](https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk)
+- **MCP Server (`io.github.lang-d/agentpulse-office-mcp`)**: [GitHub](https://github.com/lang-d/agentpulse-office-mcp) · [One-Click `.mcpb`](https://github.com/lang-d/agentpulse-office-mcp/releases/download/v1.0.0/agentpulse-office-mcp-1.0.0.mcpb)
 
 ## Privacy & Pricing
 
