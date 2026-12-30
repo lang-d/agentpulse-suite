@@ -320,7 +320,7 @@ function buildAppBodyHtml() {
     <div class="license-grid">
       <div>
         <h2 data-i18n="licTitle">One Lifetime Key Unlocks All 6 Tools (Web, Portable HTML, VS Code, Edge &amp; Firefox)</h2>
-        <p data-i18n="licDesc">Free tier lets you test real exports every day with zero sign-up. Need unlimited decks, rows, endpoints, tables, types, and all Pro themes? Grab the All-Access Pro Bundle ($24.90 once, save 34% vs. 3 singles — SpecSnap, SchemaSnap &amp; TypeSnap included).</p>
+        <p data-i18n="licDesc">Free tier lets you test real exports every day with zero sign-up. Need unlimited decks, rows, endpoints, tables, types, and all Pro themes? Grab the All-Access Pro Bundle ($24.90 once, tax included · 14-day full refund · Cards, Apple Pay &amp; Alipay — save 34% vs. 3 singles, SpecSnap, SchemaSnap &amp; TypeSnap included).</p>
         <div class="single-links">
           <span data-i18n="singlePrefix">Or buy one tool individually:</span>
           <a href="https://www.creem.io/product/prod_6ISWKwTudwTnpB5vGsYQwN" target="_blank" rel="noopener">Chat2Office ($9.90)</a>
