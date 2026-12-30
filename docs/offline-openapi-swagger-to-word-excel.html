@@ -13,7 +13,7 @@
   <meta property="og:image" content="https://lang-d.github.io/agentpulse-suite/assets/screenshot_01_hero_1280x800.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://lang-d.github.io/agentpulse-suite/assets/screenshot_01_hero_1280x800.png">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"Offline OpenAPI, Swagger & Postman to Word (.docx) & Excel (.xlsx) | AgentPulse","description":"Turn OpenAPI 3.x (JSON/YAML), Swagger 2.0, and Postman v2.1 collections into editable Word API specs and 4-sheet Excel QA matrices completely offline.","url":"https://lang-d.github.io/agentpulse-suite/offline-openapi-swagger-to-word-excel.html","applicationCategory":"BusinessApplication","operatingSystem":"Windows, macOS, Linux, Web Browser (Offline HTML)","inLanguage":"en","offers":[{"@type":"Offer","price":"0","priceCurrency":"USD","name":"Free Daily Tier"},{"@type":"Offer","price":"24.90","priceCurrency":"USD","name":"All-Access Pro Lifetime Bundle","url":"https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does this really work offline without installing an extension?","acceptedAnswer":{"@type":"Answer","text":"Yes. Download the single AgentPulse_Portable_Suite_v1.1.0.html file and double-click it in any modern browser. All PPTX, XLSX, and DOCX files compile locally in memory with zero CDN requests and zero file uploads."}},{"@type":"Question","name":"What does the $24.90 lifetime license cover?","acceptedAnswer":{"@type":"Answer","text":"One Creem license key unlocks unlimited exports across SlideSnap, TableSnap, Chat2Office, SpecSnap, and SchemaSnap on this Portable Suite, Web apps, Edge/Firefox extensions, and VS Code."}}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"Offline OpenAPI, Swagger & Postman to Word (.docx) & Excel (.xlsx) | AgentPulse","description":"Turn OpenAPI 3.x (JSON/YAML), Swagger 2.0, and Postman v2.1 collections into editable Word API specs and 4-sheet Excel QA matrices completely offline.","url":"https://lang-d.github.io/agentpulse-suite/offline-openapi-swagger-to-word-excel.html","applicationCategory":"BusinessApplication","operatingSystem":"Windows, macOS, Linux, Web Browser (Offline HTML)","inLanguage":"en","offers":[{"@type":"Offer","price":"0","priceCurrency":"USD","name":"Free Daily Tier"},{"@type":"Offer","price":"24.90","priceCurrency":"USD","name":"All-Access Pro Lifetime Bundle","url":"https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does this really work offline without installing an extension?","acceptedAnswer":{"@type":"Answer","text":"Yes. Download the single AgentPulse_Portable_Suite_v1.2.0.html file and double-click it in any modern browser. All PPTX, XLSX, and DOCX files compile locally in memory with zero CDN requests and zero file uploads."}},{"@type":"Question","name":"What does the $24.90 lifetime license cover?","acceptedAnswer":{"@type":"Answer","text":"One Creem license key unlocks unlimited exports across SlideSnap, TableSnap, Chat2Office, SpecSnap, SchemaSnap, and TypeSnap on this Portable Suite, Web apps, Edge/Firefox extensions, and VS Code."}}]}]}</script>
   <style>:root {
   --bg: #f1f5f9;
   --surface: #ffffff;
@@ -208,8 +208,8 @@ html, body {
 
 .tabs {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 10px;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
   margin-bottom: 14px;
 }
 
@@ -566,6 +566,9 @@ footer a { color: var(--blue-dark); text-decoration: none; margin: 0 6px; }
 }
 .toast.err { background: #991b1b; }
 
+@media (max-width: 1120px) {
+  .tabs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
 @media (max-width: 920px) {
   .tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .grid-2, .license-grid, .seo-band { grid-template-columns: 1fr; }
@@ -580,7 +583,7 @@ footer a { color: var(--blue-dark); text-decoration: none; margin: 0 6px; }
     <a class="brand" href="#slides">
       <span class="brand-mark">AP</span>
       <span class="brand-text">
-        <strong>AgentPulse Portable Suite v1.1.0</strong>
+        <strong>AgentPulse Portable Suite v1.2.0</strong>
         <span data-i18n="brandSub">Zero-Install Local Office &amp; API Toolkit</span>
       </span>
     </a>
@@ -595,13 +598,13 @@ footer a { color: var(--blue-dark); text-decoration: none; margin: 0 6px; }
 <main class="wrap">
   <section class="hero-strip">
     <div>
-      <h1 data-i18n="heroTitle">Five Zero-Dependency Office Engines. One Portable HTML File.</h1>
+      <h1 data-i18n="heroTitle">Six Zero-Dependency Office Engines. One Portable HTML File.</h1>
       <p data-i18n="heroDesc">Runs straight inside your browser or offline from a USB drive — no browser extension install, no server uploads, no monthly subscription.</p>
     </div>
     <div class="hero-badges">
       <span class="quota-pill" id="quotaBadge">Free today</span>
       <span id="portableDownloadLinks" class="btn-group">
-        <a class="btn-dl-portable" href="./AgentPulse_Portable_Suite_v1.1.0.html" download="AgentPulse_Portable_Suite_v1.1.0.html" data-i18n="dlPortable">Download Offline HTML</a>
+        <a class="btn-dl-portable" href="./AgentPulse_Portable_Suite_v1.2.0.html" download="AgentPulse_Portable_Suite_v1.2.0.html" data-i18n="dlPortable">Download Offline HTML</a>
         <a class="btn" href="https://github.com/lang-d/agentpulse-suite/releases/latest" target="_blank" rel="noopener" data-i18n="dlZip">Download ZIP + CLI</a>
       </span>
     </div>
@@ -627,6 +630,10 @@ footer a { color: var(--blue-dark); text-decoration: none; margin: 0 6px; }
     <button type="button" class="tab-card" data-tab="schema">
       <strong data-i18n="tabSchemaTitle">SchemaSnap · DB Dict</strong>
       <span data-i18n="tabSchemaSub">SQL / Prisma / DBML → Word &amp; Excel</span>
+    </button>
+    <button type="button" class="tab-card" data-tab="types">
+      <strong data-i18n="tabTypesTitle">TypeSnap · Type Spec</strong>
+      <span data-i18n="tabTypesSub">JSON Schema / TS / Zod → Word &amp; Excel</span>
     </button>
   </nav>
 
@@ -797,18 +804,49 @@ footer a { color: var(--blue-dark); text-decoration: none; margin: 0 6px; }
     </div>
   </section>
 
+  <!-- TYPESNAP PANEL -->
+  <section class="panel" data-panel="types">
+    <div class="grid-2">
+      <div>
+        <div class="toolbar">
+          <label class="field-label" for="typesInput" data-i18n="typesLabel">JSON Schema (Draft-07/2020-12), TypeScript interfaces/enums, or Zod</label>
+          <div class="btn-group">
+            <button type="button" class="btn active" data-types-sample="jsonschema">JSON Schema</button>
+            <button type="button" class="btn" data-types-sample="typescript">TypeScript</button>
+            <button type="button" class="btn" data-types-sample="zod">Zod</button>
+            <label class="btn file-btn"><span data-i18n="uploadBtn">Open Local File</span><input type="file" id="typesFileInput" accept=".json,.ts,.tsx,.txt"></label>
+          </div>
+        </div>
+        <textarea class="editor" id="typesInput" spellcheck="false"></textarea>
+        <div class="action-bar">
+          <button type="button" class="btn btn-primary" id="dlTypesDocxBtn" data-i18n="dlTypesDocx">Export Word Field Spec (.docx)</button>
+          <button type="button" class="btn btn-emerald" id="dlTypesXlsxBtn" data-i18n="dlTypesXlsx">Export 4-Sheet Excel Matrix (.xlsx)</button>
+          <button type="button" class="btn" id="dlTypesMdBtn" data-i18n="dlMd">Export .md</button>
+          <button type="button" class="btn" id="copyTypesMermaidBtn" data-i18n="copyClassMermaid">Copy Mermaid Class</button>
+        </div>
+      </div>
+      <div class="side-box">
+        <div class="side-head">
+          <strong data-i18n="typesPreview">Parsed Types &amp; Schemas</strong>
+          <span class="meta-sm" id="typesMeta">0 types</span>
+        </div>
+        <div class="preview-list" id="typesList"></div>
+      </div>
+    </div>
+  </section>
+
   <!-- UNIFIED LICENSE -->
   <section class="license-card">
     <div class="license-grid">
       <div>
-        <h2 data-i18n="licTitle">One Lifetime Key Unlocks All 5 Tools (Web, Portable HTML, VS Code, Edge &amp; Firefox)</h2>
-        <p data-i18n="licDesc">Free tier lets you test real exports every day with zero sign-up. Need unlimited decks, rows, endpoints, tables, and all Pro themes? Grab the All-Access Pro Bundle ($24.90 once, save 34% vs. 3 singles — SpecSnap &amp; SchemaSnap included).</p>
+        <h2 data-i18n="licTitle">One Lifetime Key Unlocks All 6 Tools (Web, Portable HTML, VS Code, Edge &amp; Firefox)</h2>
+        <p data-i18n="licDesc">Free tier lets you test real exports every day with zero sign-up. Need unlimited decks, rows, endpoints, tables, types, and all Pro themes? Grab the All-Access Pro Bundle ($24.90 once, save 34% vs. 3 singles — SpecSnap, SchemaSnap &amp; TypeSnap included).</p>
         <div class="single-links">
           <span data-i18n="singlePrefix">Or buy one tool individually:</span>
           <a href="https://www.creem.io/product/prod_6ISWKwTudwTnpB5vGsYQwN" target="_blank" rel="noopener">Chat2Office ($9.90)</a>
           <a href="https://www.creem.io/product/prod_79DNaxPBOszkiGXMWEFqNv" target="_blank" rel="noopener">TableSnap ($12.90)</a>
           <a href="https://www.creem.io/product/prod_2MrXJfu2EbZ429RIB7BkLB" target="_blank" rel="noopener">SlideSnap ($14.90)</a>
-          <a href="https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk" target="_blank" rel="noopener">All-Access + SpecSnap + SchemaSnap ($24.90)</a>
+          <a href="https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk" target="_blank" rel="noopener">All-Access + SpecSnap + SchemaSnap + TypeSnap ($24.90)</a>
         </div>
       </div>
       <div>
@@ -844,6 +882,7 @@ footer a { color: var(--blue-dark); text-decoration: none; margin: 0 6px; }
     <a href="https://chat2office.doushahelp.win/" target="_blank" rel="noopener">Chat2Office</a>
     <a href="https://lang-d.github.io/specsnap/" target="_blank" rel="noopener">SpecSnap</a>
     <a href="https://lang-d.github.io/schemasnap/" target="_blank" rel="noopener">SchemaSnap</a>
+    <a href="https://lang-d.github.io/typesnap/" target="_blank" rel="noopener">TypeSnap</a>
     <a href="https://www.creem.io/stores/chat2office" target="_blank" rel="noopener">Storefront</a>
     <a href="https://github.com/lang-d/agentpulse-suite" target="_blank" rel="noopener">GitHub</a>
     <a href="https://lang-d.github.io/agentpulse-suite/offline-office-suite-zh.html">中文说明</a>
@@ -5249,6 +5288,566 @@ function schemaToDocxConversation(schema, parseMarkdownToBlocks, options = {}) {
 return { parseSchema, schemaToMermaidEr, schemaToSheets, schemaToMarkdown, schemaToDocxConversation };
 })();
 
+__AP_MODS.typeParser = (function () {
+/**
+ * TypeSnap — Zero-Dependency JSON Schema / TypeScript / Zod Parser
+ * Supported input formats:
+ *   1. JSON Schema (Draft-07 / 2020-12: $defs, definitions, properties, required, enum, format, default, min/max, pattern, $ref)
+ *   2. TypeScript interfaces, type object literals & string/numeric enums (JSDoc /** *\/, inline // comments, ?, readonly, extends)
+ *   3. Zod schemas (z.object({...}), z.enum([...]), .optional(), .nullable(), .default(...), .describe(...), .min()/.max()/.email()/.uuid())
+ *
+ * Outputs:
+ *   - Normalized schema { format, title, types, relations }
+ *   - 4-sheet Excel Field Matrix (Types, Fields, Constraints, Relations)
+ *   - Mermaid classDiagram block
+ *   - Clean Markdown (.md) & Word (.docx) Technical Specification
+ */
+
+function stripQuotes(s) {
+  const t = String(s || "").trim();
+  if ((t.startsWith('"') && t.endsWith('"')) || (t.startsWith("'") && t.endsWith("'")) || (t.startsWith("`") && t.endsWith("`"))) {
+    return t.slice(1, -1).replace(/\\"/g, '"').replace(/\\'/g, "'");
+  }
+  return t;
+}
+
+function cleanDoc(raw) {
+  return String(raw || "")
+    .replace(/^\/\*\*?/, "")
+    .replace(/\*\/$/, "")
+    .split(/\r?\n/)
+    .map((ln) => ln.replace(/^\s*\*\s?/, "").replace(/^\s*\/\/\s?/, "").trim())
+    .filter((ln) => ln && !ln.startsWith("@"))
+    .join(" ")
+    .trim();
+}
+
+function extractBalanced(text, openIdx, openCh = "{", closeCh = "}") {
+  let depth = 0;
+  let inS = false, inD = false, inB = false, inLine = false, inBlock = false;
+  for (let i = openIdx; i < text.length; i++) {
+    const ch = text[i];
+    const next = text[i + 1];
+    const prev = text[i - 1];
+    if (inLine) { if (ch === "\n") inLine = false; continue; }
+    if (inBlock) { if (ch === "*" && next === "/") { inBlock = false; i++; } continue; }
+    if (inS) { if (ch === "'" && prev !== "\\") inS = false; continue; }
+    if (inD) { if (ch === '"' && prev !== "\\") inD = false; continue; }
+    if (inB) { if (ch === "`" && prev !== "\\") inB = false; continue; }
+    if (ch === "/" && next === "/") { inLine = true; i++; continue; }
+    if (ch === "/" && next === "*") { inBlock = true; i++; continue; }
+    if (ch === "'") { inS = true; continue; }
+    if (ch === '"') { inD = true; continue; }
+    if (ch === "`") { inB = true; continue; }
+    if (ch === openCh) depth++;
+    else if (ch === closeCh) {
+      depth--;
+      if (depth === 0) return { content: text.slice(openIdx + 1, i), endIdx: i };
+    }
+  }
+  return null;
+}
+
+function splitTopLevel(body, seps = [",", ";"]) {
+  const out = [];
+  let cur = "";
+  let dBrace = 0, dParen = 0, dBrack = 0, dAngle = 0;
+  let inS = false, inD = false, inB = false, inLine = false, inBlock = false;
+  for (let i = 0; i < body.length; i++) {
+    const ch = body[i];
+    const next = body[i + 1];
+    const prev = body[i - 1];
+    if (inLine) { cur += ch; if (ch === "\n") inLine = false; continue; }
+    if (inBlock) { cur += ch; if (ch === "*" && next === "/") { cur += next; inBlock = false; i++; } continue; }
+    if (inS) { cur += ch; if (ch === "'" && prev !== "\\") inS = false; continue; }
+    if (inD) { cur += ch; if (ch === '"' && prev !== "\\") inD = false; continue; }
+    if (inB) { cur += ch; if (ch === "`" && prev !== "\\") inB = false; continue; }
+    if (ch === "/" && next === "/") { inLine = true; cur += ch + next; i++; continue; }
+    if (ch === "/" && next === "*") { inBlock = true; cur += ch + next; i++; continue; }
+    if (ch === "'") { inS = true; cur += ch; continue; }
+    if (ch === '"') { inD = true; cur += ch; continue; }
+    if (ch === "`") { inB = true; cur += ch; continue; }
+    if (ch === "{") dBrace++;
+    else if (ch === "}") dBrace = Math.max(0, dBrace - 1);
+    else if (ch === "(") dParen++;
+    else if (ch === ")") dParen = Math.max(0, dParen - 1);
+    else if (ch === "[") dBrack++;
+    else if (ch === "]") dBrack = Math.max(0, dBrack - 1);
+    else if (ch === "<") dAngle++;
+    else if (ch === ">") dAngle = Math.max(0, dAngle - 1);
+    else if (dBrace === 0 && dParen === 0 && dBrack === 0 && dAngle === 0 && seps.includes(ch)) {
+      if (cur.trim()) out.push(cur.trim());
+      cur = "";
+      continue;
+    }
+    cur += ch;
+  }
+  if (cur.trim()) out.push(cur.trim());
+  return out;
+}
+
+function refName(ref) {
+  const parts = String(ref || "").split("/");
+  return parts[parts.length - 1] || "";
+}
+
+function formatJsonSchemaType(prop, relations, ownerName, fieldName) {
+  if (!prop || typeof prop !== "object") return "any";
+  if (prop.$ref) {
+    const target = refName(prop.$ref);
+    if (target) relations.push({ from: ownerName, field: fieldName, to: target, kind: "references" });
+    return target || "object";
+  }
+  if (Array.isArray(prop.enum)) return `enum(${prop.enum.map((v) => JSON.stringify(v)).join(" | ")})`;
+  if (prop.const !== undefined) return JSON.stringify(prop.const);
+  if (prop.type === "array") {
+    const item = prop.items ? formatJsonSchemaType(prop.items, relations, ownerName, fieldName) : "any";
+    return `${item}[]`;
+  }
+  if (Array.isArray(prop.anyOf)) return prop.anyOf.map((x) => formatJsonSchemaType(x, relations, ownerName, fieldName)).join(" | ");
+  if (Array.isArray(prop.oneOf)) return prop.oneOf.map((x) => formatJsonSchemaType(x, relations, ownerName, fieldName)).join(" | ");
+  if (Array.isArray(prop.type)) return prop.type.join(" | ");
+  return prop.type || (prop.properties ? "object" : "any");
+}
+
+function collectJsonConstraints(prop) {
+  const out = [];
+  if (prop.format) out.push(`format=${prop.format}`);
+  if (prop.minLength !== undefined) out.push(`minLength=${prop.minLength}`);
+  if (prop.maxLength !== undefined) out.push(`maxLength=${prop.maxLength}`);
+  if (prop.minimum !== undefined) out.push(`min=${prop.minimum}`);
+  if (prop.maximum !== undefined) out.push(`max=${prop.maximum}`);
+  if (prop.pattern) out.push(`pattern=${prop.pattern}`);
+  if (prop.minItems !== undefined) out.push(`minItems=${prop.minItems}`);
+  if (prop.maxItems !== undefined) out.push(`maxItems=${prop.maxItems}`);
+  if (Array.isArray(prop.enum)) out.push(`enum=[${prop.enum.join(", ")}]`);
+  if (prop.uniqueItems) out.push("uniqueItems=true");
+  return out;
+}
+
+function parseJsonSchema(rawText) {
+  const doc = JSON.parse(rawText);
+  if (!doc || typeof doc !== "object") throw new Error("Invalid JSON Schema object.");
+  const types = [];
+  const relations = [];
+
+  function visitObject(name, node) {
+    if (!node || typeof node !== "object") return;
+    const reqSet = new Set(Array.isArray(node.required) ? node.required : []);
+    const fields = [];
+    const props = node.properties || {};
+    for (const [fname, prop] of Object.entries(props)) {
+      if (!prop || typeof prop !== "object") continue;
+      const nullable = Array.isArray(prop.type) ? prop.type.includes("null") : Boolean(prop.nullable);
+      const tStr = formatJsonSchemaType(prop, relations, name, fname);
+      const cons = collectJsonConstraints(prop);
+      fields.push({
+        name: fname,
+        type: tStr,
+        required: reqSet.has(fname),
+        nullable,
+        readonly: Boolean(prop.readOnly),
+        defaultValue: prop.default !== undefined ? String(typeof prop.default === "string" ? prop.default : JSON.stringify(prop.default)) : "",
+        constraints: cons.join("; "),
+        description: String(prop.description || prop.title || "").trim(),
+      });
+    }
+    const kind = Array.isArray(node.enum) ? "enum" : "object";
+    if (fields.length || kind === "enum") {
+      types.push({
+        name,
+        kind,
+        extends: "",
+        description: String(node.description || "").trim(),
+        fields: kind === "enum"
+          ? node.enum.map((v) => ({ name: String(v), type: typeof v, required: true, nullable: false, readonly: true, defaultValue: "", constraints: "enum", description: "" }))
+          : fields,
+      });
+    }
+  }
+
+  const rootName = String(doc.title || "RootSchema").replace(/[^A-Za-z0-9_]/g, "") || "RootSchema";
+  if (doc.properties || Array.isArray(doc.enum)) visitObject(rootName, doc);
+  const defs = { ...(doc.definitions || {}), ...(doc.$defs || {}) };
+  for (const [dName, dNode] of Object.entries(defs)) {
+    visitObject(dName, dNode);
+  }
+
+  return {
+    format: "JSON Schema",
+    title: doc.title || `${rootName} Specification`,
+    types,
+    relations,
+  };
+}
+
+function getPrecedingDoc(text, idx) {
+  const before = text.slice(Math.max(0, idx - 600), idx);
+  const jsdoc = before.match(/(\/\*\*[\s\S]*?\*\/)\s*(?:export\s+(?:default\s+)?)?$/);
+  if (jsdoc) return cleanDoc(jsdoc[1]);
+  const lineMatch = before.match(/((?:^\s*\/\/[^\n]*\n)+)\s*(?:export\s+(?:default\s+)?)?$/m);
+  if (lineMatch) return cleanDoc(lineMatch[1]);
+  return "";
+}
+
+function detectTypeRefs(typeExpr, knownNames, owner, field, relations) {
+  const tokens = String(typeExpr || "").match(/\b[A-Z][A-Za-z0-9_]*\b/g) || [];
+  const skip = new Set(["String", "Number", "Boolean", "Date", "Record", "Array", "Partial", "Required", "Readonly", "Pick", "Omit", "Map", "Set", "Promise", "Unknown", "Any", "Never", "Object"]);
+  const seen = new Set();
+  for (const tok of tokens) {
+    if (tok !== owner && knownNames.has(tok) && !skip.has(tok) && !seen.has(tok)) {
+      seen.add(tok);
+      relations.push({ from: owner, field, to: tok, kind: "references" });
+    }
+  }
+}
+
+function parseZod(rawText) {
+  const text = String(rawText || "").replace(/\r\n/g, "\n");
+  const types = [];
+  const relations = [];
+
+  // z.object({...})
+  const objRe = /(?:export\s+)?(?:const|let|var)\s+(\w+)\s*=\s*z\.object\s*\(\s*\{/g;
+  let m;
+  while ((m = objRe.exec(text)) !== null) {
+    const name = m[1];
+    const openBrace = text.indexOf("{", m.index + m[0].length - 1);
+    const blk = extractBalanced(text, openBrace, "{", "}");
+    if (!blk) continue;
+    const doc = getPrecedingDoc(text, m.index);
+    const fields = [];
+    for (const rawEntry of splitTopLevel(blk.content, [","])) {
+      let leadDoc = "";
+      let entry = rawEntry;
+      const jm = entry.match(/^\s*(\/\*\*[\s\S]*?\*\/)\s*/);
+      if (jm) { leadDoc = cleanDoc(jm[1]); entry = entry.slice(jm[0].length); }
+      const lm = entry.match(/^\s*((?:\/\/[^\n]*\n\s*)+)/);
+      if (lm) { leadDoc = cleanDoc(lm[1]); entry = entry.slice(lm[0].length); }
+      const trailM = entry.match(/\/\/([^\n]*)$/);
+      if (trailM && !leadDoc) leadDoc = trailM[1].trim();
+      entry = entry.replace(/\/\/[^\n]*$/gm, "").trim();
+      if (!entry) continue;
+      const colon = entry.indexOf(":");
+      if (colon === -1) continue;
+      const fname = stripQuotes(entry.slice(0, colon).trim());
+      const expr = entry.slice(colon + 1).trim();
+      if (!fname || !expr) continue;
+
+      const isOptional = /\.optional\s*\(\s*\)/.test(expr);
+      const isNullable = /\.nullable\s*\(\s*\)/.test(expr);
+      const isNullish = /\.nullish\s*\(\s*\)/.test(expr);
+      const defM = expr.match(/\.default\s*\(([^)]*)\)/);
+      const descM = expr.match(/\.describe\s*\(\s*(["'`])([\s\S]*?)\1\s*\)/);
+
+      const cons = [];
+      for (const rule of ["email", "uuid", "url", "cuid", "datetime", "int", "positive", "nonnegative"]) {
+        if (new RegExp(`\\.${rule}\\s*\\(`).test(expr)) cons.push(rule);
+      }
+      const minM = expr.match(/\.min\s*\(\s*([^,)]+)/);
+      const maxM = expr.match(/\.max\s*\(\s*([^,)]+)/);
+      const lenM = expr.match(/\.length\s*\(\s*([^,)]+)/);
+      const regM = expr.match(/\.regex\s*\(\s*(\/[^/]+\/[gimsuy]*)/);
+      if (minM) cons.push(`min=${minM[1].trim()}`);
+      if (maxM) cons.push(`max=${maxM[1].trim()}`);
+      if (lenM) cons.push(`length=${lenM[1].trim()}`);
+      if (regM) cons.push(`regex=${regM[1]}`);
+
+      let baseType = "unknown";
+      const enumM = expr.match(/^z\.enum\s*\(\s*\[([^\]]*)\]/);
+      const arrM = expr.match(/^z\.array\s*\(\s*([^,)]+)/);
+      const primM = expr.match(/^z\.(\w+)/);
+      if (enumM) {
+        const vals = enumM[1].split(",").map((x) => stripQuotes(x)).filter(Boolean);
+        baseType = `enum(${vals.join(" | ")})`;
+        cons.push(`enum=[${vals.join(", ")}]`);
+      } else if (arrM) {
+        baseType = `${arrM[1].replace(/^z\./, "").replace(/\(\)$/, "")}[]`;
+      } else if (primM) {
+        baseType = primM[1] === "literal" ? `literal(${expr.slice(expr.indexOf("(") + 1, expr.indexOf(")"))})` : primM[1];
+      } else {
+        baseType = expr.split(".")[0].trim();
+      }
+
+      fields.push({
+        name: fname,
+        type: baseType,
+        required: !(isOptional || isNullish || Boolean(defM)),
+        nullable: isNullable || isNullish,
+        readonly: /\.readonly\s*\(\s*\)/.test(expr),
+        defaultValue: defM ? stripQuotes(defM[1].trim()) : "",
+        constraints: cons.join("; "),
+        description: descM ? descM[2].trim() : leadDoc,
+      });
+    }
+    types.push({ name, kind: "zod-object", extends: "", description: doc, fields });
+  }
+
+  // Standalone z.enum([...])
+  const enumRe = /(?:export\s+)?(?:const|let|var)\s+(\w+)\s*=\s*z\.enum\s*\(\s*\[([^\]]*)\]/g;
+  while ((m = enumRe.exec(text)) !== null) {
+    const vals = m[2].split(",").map((x) => stripQuotes(x)).filter(Boolean);
+    types.push({
+      name: m[1],
+      kind: "zod-enum",
+      extends: "",
+      description: getPrecedingDoc(text, m.index),
+      fields: vals.map((v) => ({ name: v, type: "string", required: true, nullable: false, readonly: true, defaultValue: "", constraints: "enum", description: "" })),
+    });
+  }
+
+  const known = new Set(types.map((t) => t.name));
+  for (const t of types) {
+    for (const f of t.fields) detectTypeRefs(f.type, known, t.name, f.name, relations);
+  }
+
+  return {
+    format: "Zod Schema",
+    title: types.length ? `${types[0].name} Specification` : "Zod Specification",
+    types,
+    relations,
+  };
+}
+
+function parseTypeScript(rawText) {
+  const text = String(rawText || "").replace(/\r\n/g, "\n");
+  const types = [];
+  const relations = [];
+
+  // interface Foo extends Bar { ... }
+  const ifaceRe = /(?:export\s+)?(?:default\s+)?interface\s+(\w+)(?:<[^>]+>)?(?:\s+extends\s+([^{]+))?\s*\{/g;
+  let m;
+  while ((m = ifaceRe.exec(text)) !== null) {
+    const name = m[1];
+    const ext = (m[2] || "").trim();
+    const openBrace = text.indexOf("{", m.index + m[0].length - 1);
+    const blk = extractBalanced(text, openBrace, "{", "}");
+    if (!blk) continue;
+    const doc = getPrecedingDoc(text, m.index);
+    const fields = parseTsObjectBody(blk.content);
+    types.push({ name, kind: "interface", extends: ext, description: doc, fields });
+    if (ext) {
+      ext.split(",").map((e) => e.trim().split("<")[0]).filter(Boolean).forEach((parent) => {
+        relations.push({ from: name, field: "extends", to: parent, kind: "extends" });
+      });
+    }
+  }
+
+  // type Foo = { ... }
+  const typeObjRe = /(?:export\s+)?type\s+(\w+)(?:<[^>]+>)?\s*=\s*\{/g;
+  while ((m = typeObjRe.exec(text)) !== null) {
+    const name = m[1];
+    const openBrace = text.indexOf("{", m.index + m[0].length - 1);
+    const blk = extractBalanced(text, openBrace, "{", "}");
+    if (!blk) continue;
+    types.push({ name, kind: "type", extends: "", description: getPrecedingDoc(text, m.index), fields: parseTsObjectBody(blk.content) });
+  }
+
+  // enum Foo { A = 'a', B = 'b' }
+  const enumRe = /(?:export\s+)?(?:const\s+)?enum\s+(\w+)\s*\{/g;
+  while ((m = enumRe.exec(text)) !== null) {
+    const name = m[1];
+    const openBrace = text.indexOf("{", m.index + m[0].length - 1);
+    const blk = extractBalanced(text, openBrace, "{", "}");
+    if (!blk) continue;
+    const fields = [];
+    for (const rawItem of splitTopLevel(blk.content, [","])) {
+      const clean = rawItem.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\/\/[^\n]*$/gm, "").trim();
+      if (!clean) continue;
+      const eq = clean.indexOf("=");
+      const k = (eq === -1 ? clean : clean.slice(0, eq)).trim();
+      const v = eq === -1 ? "" : stripQuotes(clean.slice(eq + 1).trim());
+      fields.push({ name: k, type: v ? (isNaN(Number(v)) ? "string" : "number") : "enum-member", required: true, nullable: false, readonly: true, defaultValue: v, constraints: "enum", description: "" });
+    }
+    types.push({ name, kind: "enum", extends: "", description: getPrecedingDoc(text, m.index), fields });
+  }
+
+  const known = new Set(types.map((t) => t.name));
+  for (const t of types) {
+    for (const f of t.fields) detectTypeRefs(f.type, known, t.name, f.name, relations);
+  }
+
+  return {
+    format: "TypeScript",
+    title: types.length ? `${types[0].name} Type Specification` : "TypeScript Specification",
+    types,
+    relations,
+  };
+}
+
+function parseTsObjectBody(body) {
+  const fields = [];
+  // Normalize newline-separated fields without semicolons safely
+  const rawLines = splitTopLevel(body, [";", ","]);
+  const entries = [];
+  for (const chunk of rawLines) {
+    // Split multi-field newline blocks while keeping JSDoc attached to next field
+    const parts = chunk.split(/\n(?=\s*(?:\/\*\*|\/\/|readonly\s+|["']?\w+["']?\??\s*:))/);
+    let pendingDoc = "";
+    for (const p of parts) {
+      const pt = p.trim();
+      if (!pt) continue;
+      if ((pt.startsWith("/**") && pt.endsWith("*/")) || /^\/\/[^\n]*$/.test(pt)) {
+        pendingDoc = (pendingDoc ? pendingDoc + " " : "") + cleanDoc(pt);
+        continue;
+      }
+      entries.push((pendingDoc ? `/** ${pendingDoc} */\n` : "") + pt);
+      pendingDoc = "";
+    }
+  }
+  for (const rawEntry of entries) {
+    let doc = "";
+    let entry = rawEntry;
+    const jm = entry.match(/^\s*(\/\*\*[\s\S]*?\*\/)\s*/);
+    if (jm) { doc = cleanDoc(jm[1]); entry = entry.slice(jm[0].length); }
+    const lm = entry.match(/^\s*((?:\/\/[^\n]*\n\s*)+)/);
+    if (lm) { doc = (doc ? doc + " " : "") + cleanDoc(lm[1]); entry = entry.slice(lm[0].length); }
+    const trailM = entry.match(/\/\/([^\n]*)$/);
+    if (trailM && !doc) doc = trailM[1].trim();
+    entry = entry.replace(/\/\/[^\n]*$/gm, "").trim();
+    if (!entry) continue;
+    const fm = entry.match(/^(readonly\s+)?(["']?[A-Za-z0-9_$]+["']?)(\?)?\s*:\s*([\s\S]+)$/);
+    if (!fm) continue;
+    const tStr = fm[4].trim();
+    const nullable = /\bnull\b/.test(tStr);
+    fields.push({
+      name: stripQuotes(fm[2]),
+      type: tStr,
+      required: !fm[3],
+      nullable,
+      readonly: Boolean(fm[1]),
+      defaultValue: "",
+      constraints: fm[1] ? "readonly" : "",
+      description: doc,
+    });
+  }
+  return fields;
+}
+function parseTypes(rawText = "") {
+  const txt = String(rawText || "").trim();
+  if (!txt) throw new Error("Paste JSON Schema, TypeScript interfaces/types, or Zod schemas first.");
+
+  let res;
+  if (txt.startsWith("{")) res = parseJsonSchema(txt);
+  else if (/\bz\.(?:object|enum|array|string|number|schema)\s*\(/.test(txt)) res = parseZod(txt);
+  else res = parseTypeScript(txt);
+
+  if (!res.types.length) {
+    throw new Error("No types/schemas detected. Supported: JSON Schema (object/definitions/$defs), TypeScript interface/type/enum, Zod z.object/z.enum.");
+  }
+  return res;
+}
+function typesToMermaidClass(spec, { maxTypes = Infinity } = {}) {
+  const list = (spec.types || []).slice(0, maxTypes);
+  const allowed = new Set(list.map((t) => t.name));
+  const lines = ["classDiagram"];
+  for (const t of list) {
+    lines.push(`  class ${t.name} {`);
+    if (t.kind.includes("enum")) lines.push("    <<enumeration>>");
+    for (const f of t.fields) {
+      const safeT = f.type.replace(/[^A-Za-z0-9_\[\]|]+/g, "_").slice(0, 32) || "any";
+      const opt = f.required ? "" : "?";
+      lines.push(`    +${safeT} ${f.name}${opt}`);
+    }
+    lines.push("  }");
+  }
+  for (const r of spec.relations || []) {
+    if (allowed.has(r.from) && allowed.has(r.to)) {
+      lines.push(r.kind === "extends" ? `  ${r.to} <|-- ${r.from}` : `  ${r.from} --> ${r.to} : ${r.field}`);
+    }
+  }
+  return lines.join("\n");
+}
+function typesToSheets(spec, { maxTypes = Infinity } = {}) {
+  const list = (spec.types || []).slice(0, maxTypes);
+  const allowed = new Set(list.map((t) => t.name));
+
+  const typeRows = [
+    ["Type Name", "Kind", "Fields", "Extends", "Description"],
+    ...list.map((t) => [t.name, t.kind, t.fields.length, t.extends || "-", t.description || ""]),
+  ];
+
+  const fieldRows = [
+    ["Type", "Field", "Data Type", "Required", "Nullable", "Readonly", "Default", "Constraints", "Description"],
+  ];
+  const constraintRows = [
+    ["Type", "Field", "Rule / Constraint", "Default"],
+  ];
+  for (const t of list) {
+    for (const f of t.fields) {
+      fieldRows.push([
+        t.name,
+        f.name,
+        f.type,
+        f.required ? "YES" : "NO",
+        f.nullable ? "YES" : "NO",
+        f.readonly ? "YES" : "NO",
+        f.defaultValue || "",
+        f.constraints || "",
+        f.description || "",
+      ]);
+      if (f.constraints) {
+        constraintRows.push([t.name, f.name, f.constraints, f.defaultValue || ""]);
+      }
+    }
+  }
+
+  const relRows = [
+    ["From Type", "Field / Edge", "To Type", "Relation"],
+    ...(spec.relations || [])
+      .filter((r) => allowed.has(r.from) || allowed.has(r.to))
+      .map((r) => [r.from, r.field, r.to, r.kind]),
+  ];
+
+  return [
+    { name: "Types", rows: typeRows },
+    { name: "Fields", rows: fieldRows },
+    { name: "Constraints", rows: constraintRows },
+    { name: "Relations", rows: relRows },
+  ];
+}
+function typesToMarkdown(spec, { maxTypes = Infinity } = {}) {
+  const list = (spec.types || []).slice(0, maxTypes);
+  const allowed = new Set(list.map((t) => t.name));
+  const lines = [
+    `# ${spec.title}`,
+    "",
+    `> Source Format: ${spec.format} | Types: ${list.length} | Relations: ${(spec.relations || []).filter((r) => allowed.has(r.from)).length}`,
+    "",
+    "## Type Overview",
+    "",
+    "| Type | Kind | Fields | Extends | Description |",
+    "| --- | --- | --- | --- | --- |",
+  ];
+  for (const t of list) {
+    lines.push(`| \`${t.name}\` | ${t.kind} | ${t.fields.length} | ${t.extends || "-"} | ${(t.description || "-").replace(/\|/g, "/")} |`);
+  }
+  lines.push("", "## Field Matrix", "");
+  for (const t of list) {
+    lines.push(`### ${t.kind === "enum" || t.kind === "zod-enum" ? "Enum" : "Type"}: \`${t.name}\``, "");
+    if (t.description) lines.push(t.description, "");
+    lines.push("| Field | Type | Required | Nullable | Default | Constraints | Description |", "| --- | --- | --- | --- | --- | --- | --- |");
+    for (const f of t.fields) {
+      lines.push(`| \`${f.name}\` | \`${f.type.replace(/\|/g, "/")}\` | ${f.required ? "YES" : "NO"} | ${f.nullable ? "YES" : "NO"} | ${f.defaultValue || "-"} | ${(f.constraints || "-").replace(/\|/g, "/")} | ${(f.description || "-").replace(/\|/g, "/")} |`);
+    }
+    lines.push("");
+  }
+  lines.push("## Class Diagram (Mermaid)", "", "```mermaid", typesToMermaidClass(spec, { maxTypes }), "```", "");
+  return lines.join("\n").trim() + "\n";
+}
+function typesToDocxConversation(spec, parseMarkdownToBlocks, options = {}) {
+  const md = typesToMarkdown(spec, options);
+  const blocks = parseMarkdownToBlocks(md);
+  return {
+    title: `${spec.title} — Field Matrix`,
+    platform: `${spec.format} · TypeSnap`,
+    messages: [{ id: "type1", role: "assistant", blocks }],
+  };
+}
+
+return { parseTypes, typesToMermaidClass, typesToSheets, typesToMarkdown, typesToDocxConversation };
+})();
+
 </script>
 <script>
 /* global __AP_MODS */
@@ -5258,16 +5857,16 @@ return { parseSchema, schemaToMermaidEr, schemaToSheets, schemaToMarkdown, schem
   const BUNDLE_URL = "https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk";
   const ACTIVATE_URL = "https://api.creem.io/v1/client/licenses/activate";
   const STORAGE_KEY = "agentpulse_suite_state_v1";
-  const FREE_DAILY_LIMITS = { slides: 2, excel: 3, word: 2, spec: 2, schema: 2 };
-  const FREE_CAPS = { slidesMax: 8, rowsMax: 100, endpointsMax: 8, tablesMax: 6 };
+  const FREE_DAILY_LIMITS = { slides: 2, excel: 3, word: 2, spec: 2, schema: 2, types: 2 };
+  const FREE_CAPS = { slidesMax: 8, rowsMax: 100, endpointsMax: 8, tablesMax: 6, typesMax: 8 };
 
   const I18N = {
     en: {
       brandSub: "Zero-Install Local Office & API Toolkit",
       offlinePill: "100% Local Processing · No Uploads",
       topCta: "Unlock All-Access Pro — $24.90",
-      heroTitle: "Five Zero-Dependency Office Engines. One Portable HTML File.",
-      heroDesc: "Runs straight inside your browser or offline from a USB drive — no browser extension install, no server uploads, no monthly subscription. Converts Markdown, AI chats, CSV/JSONL, OpenAPI/Postman specs, and SQL/Prisma/DBML schemas into native PowerPoint, Excel, and Word files.",
+      heroTitle: "Six Zero-Dependency Office Engines. One Portable HTML File.",
+      heroDesc: "Runs straight inside your browser or offline from a USB drive — no browser extension install, no server uploads, no monthly subscription. Converts Markdown, AI chats, CSV/JSONL, OpenAPI/Postman, SQL/Prisma/DBML, and JSON Schema/TypeScript/Zod into native PowerPoint, Excel, and Word files.",
       dlPortable: "Download Offline HTML",
       dlZip: "Download ZIP + CLI",
       tabSlidesTitle: "SlideSnap · PPTX",
@@ -5280,6 +5879,8 @@ return { parseSchema, schemaToMermaidEr, schemaToSheets, schemaToMarkdown, schem
       tabSpecSub: "OpenAPI / Postman → Word & Excel",
       tabSchemaTitle: "SchemaSnap · DB Dict",
       tabSchemaSub: "SQL / Prisma / DBML → Word & Excel",
+      tabTypesTitle: "TypeSnap · Type Spec",
+      tabTypesSub: "JSON Schema / TS / Zod → Word & Excel",
       sampleBtn: "Load Sample",
       uploadBtn: "Open Local File",
       slidesLabel: "Markdown Deck Outline",
@@ -5310,12 +5911,17 @@ return { parseSchema, schemaToMermaidEr, schemaToSheets, schemaToMarkdown, schem
       dlSchemaDocx: "Export Word Data Dictionary (.docx)",
       dlSchemaXlsx: "Export 4-Sheet Excel Dict (.xlsx)",
       copyMermaid: "Copy Mermaid ER",
-      licTitle: "One Lifetime Key Unlocks All 5 Tools (Web, Portable HTML, VS Code, Edge & Firefox)",
-      licDesc: "Free tier lets you test real exports every day with zero sign-up. Need unlimited decks, rows, endpoints, tables, and all Pro themes? Grab the All-Access Pro Bundle ($24.90 once, save 34% vs. 3 singles — SpecSnap & SchemaSnap included). Documents never leave your machine — only the one-time license key check calls Creem.",
+      typesLabel: "JSON Schema (Draft-07/2020-12), TypeScript interfaces/enums, or Zod",
+      typesPreview: "Parsed Types & Schemas",
+      dlTypesDocx: "Export Word Field Spec (.docx)",
+      dlTypesXlsx: "Export 4-Sheet Excel Matrix (.xlsx)",
+      copyClassMermaid: "Copy Mermaid Class",
+      licTitle: "One Lifetime Key Unlocks All 6 Tools (Web, Portable HTML, VS Code, Edge & Firefox)",
+      licDesc: "Free tier lets you test real exports every day with zero sign-up. Need unlimited decks, rows, endpoints, tables, types, and all Pro themes? Grab the All-Access Pro Bundle ($24.90 once, save 34% vs. 3 singles — SpecSnap, SchemaSnap & TypeSnap included). Documents never leave your machine — only the one-time license key check calls Creem.",
       licPlaceholder: "Enter Creem License Key (e.g. XXXXXXXX-...)",
       licActivate: "Activate Pro Key",
       licBuy: "Get Bundle — $24.90 Once",
-      proActive: "PRO ACTIVE · Unlimited exports across all 5 engines",
+      proActive: "PRO ACTIVE · Unlimited exports across all 6 engines",
       freeStatusPrefix: "Free today left",
       langLabel: "中文",
       card1Title: "IT-Friendly & Air-Gapped Ready",
@@ -5333,8 +5939,8 @@ return { parseSchema, schemaToMermaidEr, schemaToSheets, schemaToMarkdown, schem
       brandSub: "免安装 · 纯本地离线办公与接口文档套件",
       offlinePill: "100% 本地运算 · 零上传",
       topCta: "买断全家桶 Pro — $24.90",
-      heroTitle: "五套零依赖办公引擎，装进一个单文件离线 HTML",
-      heroDesc: "直接在浏览器使用，或双击本地/U盘里的单文件 HTML 离线运行——无需安装浏览器插件、无需联网上传文件、无需按月订阅。将 Markdown、AI 对话、CSV/JSONL、OpenAPI/Swagger/Postman 与 SQL/Prisma/DBML 一键转成原生可编辑 PPTX、XLSX 与 DOCX。",
+      heroTitle: "六套零依赖办公引擎，装进一个单文件离线 HTML",
+      heroDesc: "直接在浏览器使用，或双击本地/U盘里的单文件 HTML 离线运行——无需安装浏览器插件、无需联网上传文件、无需按月订阅。将 Markdown、AI 对话、CSV/JSONL、OpenAPI/Postman、SQL/Prisma/DBML 与 JSON Schema/TS/Zod 一键转成原生可编辑 PPTX、XLSX 与 DOCX。",
       dlPortable: "下载离线单文件 HTML",
       dlZip: "下载 ZIP 含命令行 CLI",
       tabSlidesTitle: "SlideSnap · 转 PPT",
@@ -5347,6 +5953,8 @@ return { parseSchema, schemaToMermaidEr, schemaToSheets, schemaToMarkdown, schem
       tabSpecSub: "OpenAPI / Postman → Word & Excel",
       tabSchemaTitle: "SchemaSnap · 数据字典",
       tabSchemaSub: "SQL / Prisma / DBML → Word & Excel",
+      tabTypesTitle: "TypeSnap · 类型规格书",
+      tabTypesSub: "JSON Schema / TS / Zod → Word & Excel",
       sampleBtn: "载入示例",
       uploadBtn: "打开本地文件",
       slidesLabel: "Markdown 演示文稿大纲",
@@ -5377,12 +5985,17 @@ return { parseSchema, schemaToMermaidEr, schemaToSheets, schemaToMarkdown, schem
       dlSchemaDocx: "导出 Word 数据字典 (.docx)",
       dlSchemaXlsx: "导出 4 表 Excel 数据字典 (.xlsx)",
       copyMermaid: "复制 Mermaid ER 图",
-      licTitle: "一个永久授权码，解锁全部 5 款工具（网页版 / 离线单文件 / VS Code / Edge / Firefox）",
-      licDesc: "免费版每日可直接测试真实二进制导出，无需注册。需要无限页数、无限行数、无限接口、无限数据表与全部高管主题？一次性 $24.90 买断全家桶（较 3 款单品省 34%，并赠送 SpecSnap 与 SchemaSnap）。所有文档永不离开本机，仅在首次激活授权码时连接 Creem 验证一次。",
+      typesLabel: "JSON Schema、TypeScript 接口/枚举或 Zod 校验规则",
+      typesPreview: "识别到的类型与结构",
+      dlTypesDocx: "导出 Word 字段规格书 (.docx)",
+      dlTypesXlsx: "导出 4 表 Excel 字段矩阵 (.xlsx)",
+      copyClassMermaid: "复制 Mermaid 类图",
+      licTitle: "一个永久授权码，解锁全部 6 款工具（网页版 / 离线单文件 / VS Code / Edge / Firefox）",
+      licDesc: "免费版每日可直接测试真实二进制导出，无需注册。需要无限页数、无限行数、无限接口、无限数据表、无限类型与全部高管主题？一次性 $24.90 买断全家桶（较 3 款单品省 34%，并赠送 SpecSnap、SchemaSnap 与 TypeSnap）。所有文档永不离开本机，仅在首次激活授权码时连接 Creem 验证一次。",
       licPlaceholder: "输入 Creem 授权码（例如 XXXXXXXX-...）",
       licActivate: "激活 Pro 授权码",
       licBuy: "$24.90 一次性买断全家桶",
-      proActive: "PRO 已激活 · 5 大引擎全功能无限导出",
+      proActive: "PRO 已激活 · 6 大引擎全功能无限导出",
       freeStatusPrefix: "今日免费剩余",
       langLabel: "EN",
       card1Title: "内网与受限办公电脑可用",
@@ -5594,6 +6207,56 @@ Table posts {
 }`,
   };
 
+  const SAMPLE_TYPES = {
+    jsonschema: JSON.stringify({
+      $schema: "https://json-schema.org/draft/2020-12/schema",
+      title: "OrderPayload",
+      type: "object",
+      required: ["orderId", "sku", "items"],
+      properties: {
+        orderId: { type: "string", pattern: "^[0-9]{18}$", description: "18-digit order tracking ID" },
+        sku: { type: "string", default: "004819", minLength: 6, description: "Leading-zero safe SKU" },
+        items: { type: "array", items: { $ref: "#/$defs/LineItem" }, minItems: 1 },
+      },
+      $defs: {
+        LineItem: {
+          type: "object",
+          required: ["code", "qty"],
+          properties: {
+            code: { type: "string", default: "001240" },
+            qty: { type: "integer", minimum: 1, maximum: 999 },
+          },
+        },
+      },
+    }, null, 2),
+    typescript: `/** Workspace account */
+export interface Workspace extends BaseEntity {
+  /** Primary ID */
+  readonly id: string;
+  /** Zero-padded tenant code */
+  code: string;
+  owner?: Member | null;
+}
+
+export interface Member {
+  email: string; // Login email
+  role: Role;
+}
+
+export enum Role {
+  Admin = "admin",
+  Member = "member",
+}`,
+    zod: `/** Payment request body */
+export const PaymentSchema = z.object({
+  orderId: z.string().min(12).max(24).describe("18-digit tracking ID"),
+  sku: z.string().default("004819").describe("SKU keeping leading zeros"),
+  email: z.string().email().optional(),
+  amountCents: z.number().int().positive(),
+  status: z.enum(["pending", "paid", "refunded"]).default("pending"),
+});`,
+  };
+
   function todayKey() {
     return new Date().toISOString().slice(0, 10);
   }
@@ -5601,16 +6264,16 @@ Table posts {
   function loadState() {
     try {
       const raw = localStorage.getItem(STORAGE_KEY);
-      const base = { isPro: false, licenseKey: "", date: todayKey(), used: { slides: 0, excel: 0, word: 0, spec: 0, schema: 0 }, lang: "" };
+      const base = { isPro: false, licenseKey: "", date: todayKey(), used: { slides: 0, excel: 0, word: 0, spec: 0, schema: 0, types: 0 }, lang: "" };
       if (!raw) return base;
       const parsed = JSON.parse(raw);
       if (parsed.date !== todayKey()) {
         parsed.date = todayKey();
-        parsed.used = { slides: 0, excel: 0, word: 0, spec: 0, schema: 0 };
+        parsed.used = { slides: 0, excel: 0, word: 0, spec: 0, schema: 0, types: 0 };
       }
       return { ...base, ...parsed, used: { ...base.used, ...(parsed.used || {}) } };
     } catch {
-      return { isPro: false, licenseKey: "", date: todayKey(), used: { slides: 0, excel: 0, word: 0, spec: 0, schema: 0 }, lang: "" };
+      return { isPro: false, licenseKey: "", date: todayKey(), used: { slides: 0, excel: 0, word: 0, spec: 0, schema: 0, types: 0 }, lang: "" };
     }
   }
 
@@ -5625,6 +6288,7 @@ Table posts {
   let parsedDeck = null;
   let parsedSpec = null;
   let parsedSchema = null;
+  let parsedTypes = null;
 
   function saveState() {
     state.lang = lang;
@@ -5725,6 +6389,15 @@ Table posts {
       const docxBytes = __AP_MODS.docxBuilder.buildDocxBytes(conv, { template: "academic", includePrompts: false });
       return { schema, sheets, mermaid, xlsxBytes, docxBytes };
     },
+    compileTypes(raw, maxTypes) {
+      const spec = __AP_MODS.typeParser.parseTypes(raw || SAMPLE_TYPES.jsonschema);
+      const sheets = __AP_MODS.typeParser.typesToSheets(spec, { maxTypes: maxTypes || Infinity });
+      const mermaid = __AP_MODS.typeParser.typesToMermaidClass(spec, { maxTypes: maxTypes || Infinity });
+      const xlsxBytes = __AP_MODS.xlsxBuilder.buildXlsxBytes(sheets, { preserveLeadingZeros: true, parseNumbers: true, freezeHeader: true });
+      const conv = __AP_MODS.typeParser.typesToDocxConversation(spec, __AP_MODS.parsers.parseMarkdownToBlocks, { maxTypes: maxTypes || Infinity });
+      const docxBytes = __AP_MODS.docxBuilder.buildDocxBytes(conv, { template: "academic", includePrompts: false });
+      return { spec, sheets, mermaid, xlsxBytes, docxBytes };
+    },
     bundleUrl: BUNDLE_URL,
   };
 
@@ -5747,6 +6420,7 @@ Table posts {
     renderWordSummary();
     renderSpecPreview();
     renderSchemaPreview();
+    renderTypesPreview();
   }
 
   function renderQuota() {
@@ -5980,6 +6654,37 @@ Table posts {
     }
   }
 
+  function renderTypesPreview() {
+    const list = $("typesList");
+    if (!list) return;
+    list.replaceChildren();
+    try {
+      parsedTypes = __AP_MODS.typeParser.parseTypes($("typesInput").value || SAMPLE_TYPES.jsonschema);
+      $("typesMeta").textContent = `${parsedTypes.format} · ${parsedTypes.types.length} types · ${parsedTypes.relations.length} refs`;
+      parsedTypes.types.forEach((tp) => {
+        const card = document.createElement("div");
+        card.className = "mini-card";
+        const head = document.createElement("div");
+        head.className = "mini-card-head";
+        const tag = document.createElement("span");
+        tag.className = "badge badge-pro";
+        tag.textContent = `${tp.kind} · ${tp.fields.length}`;
+        const name = document.createElement("code");
+        name.textContent = tp.name;
+        name.style.fontWeight = "700";
+        const cmt = document.createElement("span");
+        cmt.className = "meta-sm";
+        cmt.textContent = tp.description || "";
+        head.append(tag, name, cmt);
+        card.appendChild(head);
+        list.appendChild(card);
+      });
+    } catch (err) {
+      parsedTypes = null;
+      $("typesMeta").textContent = `Parse error: ${err.message}`;
+    }
+  }
+
   async function activateKey() {
     const input = $("licInput");
     const status = $("licStatus");
@@ -6024,15 +6729,16 @@ Table posts {
     $("wordInput").value = SAMPLE_WORD;
     $("specInput").value = SAMPLE_SPEC.openapi;
     if ($("schemaInput")) $("schemaInput").value = SAMPLE_SCHEMA.mysql;
+    if ($("typesInput")) $("typesInput").value = SAMPLE_TYPES.jsonschema;
 
     // Tab switching
     document.querySelectorAll("[data-tab]").forEach((btn) => {
       btn.addEventListener("click", () => switchTab(btn.getAttribute("data-tab")));
     });
 
-    // Honor URL hash (#slides, #excel, #word, #spec, #schema) so SEO pages jump straight into the right tab
+    // Honor URL hash (#slides, #excel, #word, #spec, #schema, #types)
     const h = String(window.location.hash || "").replace(/^#/, "");
-    if (["slides", "excel", "word", "spec", "schema"].includes(h)) activeTab = h; else activeTab = "spec";
+    if (["slides", "excel", "word", "spec", "schema", "types"].includes(h)) activeTab = h; else activeTab = "spec";
 
     // Hide self-download links when opened locally from file://
     if (window.location.protocol === "file:") {
@@ -6053,6 +6759,7 @@ Table posts {
     $("wordInput").addEventListener("input", renderWordSummary);
     $("specInput").addEventListener("input", renderSpecPreview);
     if ($("schemaInput")) $("schemaInput").addEventListener("input", renderSchemaPreview);
+    if ($("typesInput")) $("typesInput").addEventListener("input", renderTypesPreview);
 
     // Samples & local file opens
     $("slidesSampleBtn").addEventListener("click", () => { $("slidesInput").value = SAMPLE_SLIDES; renderSlidesPreview(); });
@@ -6104,6 +6811,20 @@ Table posts {
       $("schemaFileInput").addEventListener("change", async (e) => {
         const f = e.target.files && e.target.files[0]; if (!f) return;
         $("schemaInput").value = await f.text(); renderSchemaPreview();
+      });
+    }
+    document.querySelectorAll("[data-types-sample]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const kind = btn.getAttribute("data-types-sample");
+        document.querySelectorAll("[data-types-sample]").forEach((b) => b.classList.toggle("active", b === btn));
+        $("typesInput").value = SAMPLE_TYPES[kind];
+        renderTypesPreview();
+      });
+    });
+    if ($("typesFileInput")) {
+      $("typesFileInput").addEventListener("change", async (e) => {
+        const f = e.target.files && e.target.files[0]; if (!f) return;
+        $("typesInput").value = await f.text(); renderTypesPreview();
       });
     }
 
@@ -6239,6 +6960,45 @@ Table posts {
       $("copySchemaMermaidBtn").addEventListener("click", async () => {
         if (!parsedSchema) return;
         try { await navigator.clipboard.writeText(__AP_MODS.schemaParser.schemaToMermaidEr(parsedSchema)); toast("Copied Mermaid erDiagram."); }
+        catch { toast("Clipboard blocked; export .md instead.", true); }
+      });
+    }
+
+    // TypeSnap exports
+    if ($("dlTypesDocxBtn")) {
+      $("dlTypesDocxBtn").addEventListener("click", () => {
+        if (!canUse("types").allowed) { toast(t("limitReached"), true); return; }
+        if (!parsedTypes) { toast("Fix JSON Schema / TypeScript / Zod syntax first.", true); return; }
+        const cap = state.isPro ? Infinity : FREE_CAPS.typesMax;
+        const conv = __AP_MODS.typeParser.typesToDocxConversation(parsedTypes, __AP_MODS.parsers.parseMarkdownToBlocks, { maxTypes: cap });
+        const bytes = __AP_MODS.docxBuilder.buildDocxBytes(conv, { template: "academic", includePrompts: false });
+        downloadBlob(bytes, safeFile(parsedTypes.title, "types_spec") + ".docx", "application/vnd.openxmlformats-officedocument.wordprocessingml.document");
+        recordUse("types");
+        toast("Downloaded Word Field Spec (.docx).");
+      });
+    }
+    if ($("dlTypesXlsxBtn")) {
+      $("dlTypesXlsxBtn").addEventListener("click", () => {
+        if (!canUse("types").allowed) { toast(t("limitReached"), true); return; }
+        if (!parsedTypes) { toast("Fix JSON Schema / TypeScript / Zod syntax first.", true); return; }
+        const cap = state.isPro ? Infinity : FREE_CAPS.typesMax;
+        const sheets = __AP_MODS.typeParser.typesToSheets(parsedTypes, { maxTypes: cap });
+        const bytes = __AP_MODS.xlsxBuilder.buildXlsxBytes(sheets, { preserveLeadingZeros: true, parseNumbers: true, freezeHeader: true });
+        downloadBlob(bytes, safeFile(parsedTypes.title, "types_matrix") + ".xlsx", "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet");
+        recordUse("types");
+        toast("Downloaded 4-sheet Excel Field Matrix (.xlsx).");
+      });
+    }
+    if ($("dlTypesMdBtn")) {
+      $("dlTypesMdBtn").addEventListener("click", () => {
+        if (!parsedTypes) return;
+        downloadBlob(__AP_MODS.typeParser.typesToMarkdown(parsedTypes), safeFile(parsedTypes.title, "types_spec") + ".md", "text/markdown;charset=utf-8");
+      });
+    }
+    if ($("copyTypesMermaidBtn")) {
+      $("copyTypesMermaidBtn").addEventListener("click", async () => {
+        if (!parsedTypes) return;
+        try { await navigator.clipboard.writeText(__AP_MODS.typeParser.typesToMermaidClass(parsedTypes)); toast("Copied Mermaid classDiagram."); }
         catch { toast("Clipboard blocked; export .md instead.", true); }
       });
     }

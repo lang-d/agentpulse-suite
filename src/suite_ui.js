@@ -5,16 +5,16 @@
   const BUNDLE_URL = "https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk";
   const ACTIVATE_URL = "https://api.creem.io/v1/client/licenses/activate";
   const STORAGE_KEY = "agentpulse_suite_state_v1";
-  const FREE_DAILY_LIMITS = { slides: 2, excel: 3, word: 2, spec: 2, schema: 2 };
-  const FREE_CAPS = { slidesMax: 8, rowsMax: 100, endpointsMax: 8, tablesMax: 6 };
+  const FREE_DAILY_LIMITS = { slides: 2, excel: 3, word: 2, spec: 2, schema: 2, types: 2 };
+  const FREE_CAPS = { slidesMax: 8, rowsMax: 100, endpointsMax: 8, tablesMax: 6, typesMax: 8 };
 
   const I18N = {
     en: {
       brandSub: "Zero-Install Local Office & API Toolkit",
       offlinePill: "100% Local Processing · No Uploads",
       topCta: "Unlock All-Access Pro — $24.90",
-      heroTitle: "Five Zero-Dependency Office Engines. One Portable HTML File.",
-      heroDesc: "Runs straight inside your browser or offline from a USB drive — no browser extension install, no server uploads, no monthly subscription. Converts Markdown, AI chats, CSV/JSONL, OpenAPI/Postman specs, and SQL/Prisma/DBML schemas into native PowerPoint, Excel, and Word files.",
+      heroTitle: "Six Zero-Dependency Office Engines. One Portable HTML File.",
+      heroDesc: "Runs straight inside your browser or offline from a USB drive — no browser extension install, no server uploads, no monthly subscription. Converts Markdown, AI chats, CSV/JSONL, OpenAPI/Postman, SQL/Prisma/DBML, and JSON Schema/TypeScript/Zod into native PowerPoint, Excel, and Word files.",
       dlPortable: "Download Offline HTML",
       dlZip: "Download ZIP + CLI",
       tabSlidesTitle: "SlideSnap · PPTX",
@@ -27,6 +27,8 @@
       tabSpecSub: "OpenAPI / Postman → Word & Excel",
       tabSchemaTitle: "SchemaSnap · DB Dict",
       tabSchemaSub: "SQL / Prisma / DBML → Word & Excel",
+      tabTypesTitle: "TypeSnap · Type Spec",
+      tabTypesSub: "JSON Schema / TS / Zod → Word & Excel",
       sampleBtn: "Load Sample",
       uploadBtn: "Open Local File",
       slidesLabel: "Markdown Deck Outline",
@@ -57,12 +59,17 @@
       dlSchemaDocx: "Export Word Data Dictionary (.docx)",
       dlSchemaXlsx: "Export 4-Sheet Excel Dict (.xlsx)",
       copyMermaid: "Copy Mermaid ER",
-      licTitle: "One Lifetime Key Unlocks All 5 Tools (Web, Portable HTML, VS Code, Edge & Firefox)",
-      licDesc: "Free tier lets you test real exports every day with zero sign-up. Need unlimited decks, rows, endpoints, tables, and all Pro themes? Grab the All-Access Pro Bundle ($24.90 once, save 34% vs. 3 singles — SpecSnap & SchemaSnap included). Documents never leave your machine — only the one-time license key check calls Creem.",
+      typesLabel: "JSON Schema (Draft-07/2020-12), TypeScript interfaces/enums, or Zod",
+      typesPreview: "Parsed Types & Schemas",
+      dlTypesDocx: "Export Word Field Spec (.docx)",
+      dlTypesXlsx: "Export 4-Sheet Excel Matrix (.xlsx)",
+      copyClassMermaid: "Copy Mermaid Class",
+      licTitle: "One Lifetime Key Unlocks All 6 Tools (Web, Portable HTML, VS Code, Edge & Firefox)",
+      licDesc: "Free tier lets you test real exports every day with zero sign-up. Need unlimited decks, rows, endpoints, tables, types, and all Pro themes? Grab the All-Access Pro Bundle ($24.90 once, save 34% vs. 3 singles — SpecSnap, SchemaSnap & TypeSnap included). Documents never leave your machine — only the one-time license key check calls Creem.",
       licPlaceholder: "Enter Creem License Key (e.g. XXXXXXXX-...)",
       licActivate: "Activate Pro Key",
       licBuy: "Get Bundle — $24.90 Once",
-      proActive: "PRO ACTIVE · Unlimited exports across all 5 engines",
+      proActive: "PRO ACTIVE · Unlimited exports across all 6 engines",
       freeStatusPrefix: "Free today left",
       langLabel: "中文",
       card1Title: "IT-Friendly & Air-Gapped Ready",
@@ -80,8 +87,8 @@
       brandSub: "免安装 · 纯本地离线办公与接口文档套件",
       offlinePill: "100% 本地运算 · 零上传",
       topCta: "买断全家桶 Pro — $24.90",
-      heroTitle: "五套零依赖办公引擎，装进一个单文件离线 HTML",
-      heroDesc: "直接在浏览器使用，或双击本地/U盘里的单文件 HTML 离线运行——无需安装浏览器插件、无需联网上传文件、无需按月订阅。将 Markdown、AI 对话、CSV/JSONL、OpenAPI/Swagger/Postman 与 SQL/Prisma/DBML 一键转成原生可编辑 PPTX、XLSX 与 DOCX。",
+      heroTitle: "六套零依赖办公引擎，装进一个单文件离线 HTML",
+      heroDesc: "直接在浏览器使用，或双击本地/U盘里的单文件 HTML 离线运行——无需安装浏览器插件、无需联网上传文件、无需按月订阅。将 Markdown、AI 对话、CSV/JSONL、OpenAPI/Postman、SQL/Prisma/DBML 与 JSON Schema/TS/Zod 一键转成原生可编辑 PPTX、XLSX 与 DOCX。",
       dlPortable: "下载离线单文件 HTML",
       dlZip: "下载 ZIP 含命令行 CLI",
       tabSlidesTitle: "SlideSnap · 转 PPT",
@@ -94,6 +101,8 @@
       tabSpecSub: "OpenAPI / Postman → Word & Excel",
       tabSchemaTitle: "SchemaSnap · 数据字典",
       tabSchemaSub: "SQL / Prisma / DBML → Word & Excel",
+      tabTypesTitle: "TypeSnap · 类型规格书",
+      tabTypesSub: "JSON Schema / TS / Zod → Word & Excel",
       sampleBtn: "载入示例",
       uploadBtn: "打开本地文件",
       slidesLabel: "Markdown 演示文稿大纲",
@@ -124,12 +133,17 @@
       dlSchemaDocx: "导出 Word 数据字典 (.docx)",
       dlSchemaXlsx: "导出 4 表 Excel 数据字典 (.xlsx)",
       copyMermaid: "复制 Mermaid ER 图",
-      licTitle: "一个永久授权码，解锁全部 5 款工具（网页版 / 离线单文件 / VS Code / Edge / Firefox）",
-      licDesc: "免费版每日可直接测试真实二进制导出，无需注册。需要无限页数、无限行数、无限接口、无限数据表与全部高管主题？一次性 $24.90 买断全家桶（较 3 款单品省 34%，并赠送 SpecSnap 与 SchemaSnap）。所有文档永不离开本机，仅在首次激活授权码时连接 Creem 验证一次。",
+      typesLabel: "JSON Schema、TypeScript 接口/枚举或 Zod 校验规则",
+      typesPreview: "识别到的类型与结构",
+      dlTypesDocx: "导出 Word 字段规格书 (.docx)",
+      dlTypesXlsx: "导出 4 表 Excel 字段矩阵 (.xlsx)",
+      copyClassMermaid: "复制 Mermaid 类图",
+      licTitle: "一个永久授权码，解锁全部 6 款工具（网页版 / 离线单文件 / VS Code / Edge / Firefox）",
+      licDesc: "免费版每日可直接测试真实二进制导出，无需注册。需要无限页数、无限行数、无限接口、无限数据表、无限类型与全部高管主题？一次性 $24.90 买断全家桶（较 3 款单品省 34%，并赠送 SpecSnap、SchemaSnap 与 TypeSnap）。所有文档永不离开本机，仅在首次激活授权码时连接 Creem 验证一次。",
       licPlaceholder: "输入 Creem 授权码（例如 XXXXXXXX-...）",
       licActivate: "激活 Pro 授权码",
       licBuy: "$24.90 一次性买断全家桶",
-      proActive: "PRO 已激活 · 5 大引擎全功能无限导出",
+      proActive: "PRO 已激活 · 6 大引擎全功能无限导出",
       freeStatusPrefix: "今日免费剩余",
       langLabel: "EN",
       card1Title: "内网与受限办公电脑可用",
@@ -341,6 +355,56 @@ Table posts {
 }`,
   };
 
+  const SAMPLE_TYPES = {
+    jsonschema: JSON.stringify({
+      $schema: "https://json-schema.org/draft/2020-12/schema",
+      title: "OrderPayload",
+      type: "object",
+      required: ["orderId", "sku", "items"],
+      properties: {
+        orderId: { type: "string", pattern: "^[0-9]{18}$", description: "18-digit order tracking ID" },
+        sku: { type: "string", default: "004819", minLength: 6, description: "Leading-zero safe SKU" },
+        items: { type: "array", items: { $ref: "#/$defs/LineItem" }, minItems: 1 },
+      },
+      $defs: {
+        LineItem: {
+          type: "object",
+          required: ["code", "qty"],
+          properties: {
+            code: { type: "string", default: "001240" },
+            qty: { type: "integer", minimum: 1, maximum: 999 },
+          },
+        },
+      },
+    }, null, 2),
+    typescript: `/** Workspace account */
+export interface Workspace extends BaseEntity {
+  /** Primary ID */
+  readonly id: string;
+  /** Zero-padded tenant code */
+  code: string;
+  owner?: Member | null;
+}
+
+export interface Member {
+  email: string; // Login email
+  role: Role;
+}
+
+export enum Role {
+  Admin = "admin",
+  Member = "member",
+}`,
+    zod: `/** Payment request body */
+export const PaymentSchema = z.object({
+  orderId: z.string().min(12).max(24).describe("18-digit tracking ID"),
+  sku: z.string().default("004819").describe("SKU keeping leading zeros"),
+  email: z.string().email().optional(),
+  amountCents: z.number().int().positive(),
+  status: z.enum(["pending", "paid", "refunded"]).default("pending"),
+});`,
+  };
+
   function todayKey() {
     return new Date().toISOString().slice(0, 10);
   }
@@ -348,16 +412,16 @@ Table posts {
   function loadState() {
     try {
       const raw = localStorage.getItem(STORAGE_KEY);
-      const base = { isPro: false, licenseKey: "", date: todayKey(), used: { slides: 0, excel: 0, word: 0, spec: 0, schema: 0 }, lang: "" };
+      const base = { isPro: false, licenseKey: "", date: todayKey(), used: { slides: 0, excel: 0, word: 0, spec: 0, schema: 0, types: 0 }, lang: "" };
       if (!raw) return base;
       const parsed = JSON.parse(raw);
       if (parsed.date !== todayKey()) {
         parsed.date = todayKey();
-        parsed.used = { slides: 0, excel: 0, word: 0, spec: 0, schema: 0 };
+        parsed.used = { slides: 0, excel: 0, word: 0, spec: 0, schema: 0, types: 0 };
       }
       return { ...base, ...parsed, used: { ...base.used, ...(parsed.used || {}) } };
     } catch {
-      return { isPro: false, licenseKey: "", date: todayKey(), used: { slides: 0, excel: 0, word: 0, spec: 0, schema: 0 }, lang: "" };
+      return { isPro: false, licenseKey: "", date: todayKey(), used: { slides: 0, excel: 0, word: 0, spec: 0, schema: 0, types: 0 }, lang: "" };
     }
   }
 
@@ -372,6 +436,7 @@ Table posts {
   let parsedDeck = null;
   let parsedSpec = null;
   let parsedSchema = null;
+  let parsedTypes = null;
 
   function saveState() {
     state.lang = lang;
@@ -472,6 +537,15 @@ Table posts {
       const docxBytes = __AP_MODS.docxBuilder.buildDocxBytes(conv, { template: "academic", includePrompts: false });
       return { schema, sheets, mermaid, xlsxBytes, docxBytes };
     },
+    compileTypes(raw, maxTypes) {
+      const spec = __AP_MODS.typeParser.parseTypes(raw || SAMPLE_TYPES.jsonschema);
+      const sheets = __AP_MODS.typeParser.typesToSheets(spec, { maxTypes: maxTypes || Infinity });
+      const mermaid = __AP_MODS.typeParser.typesToMermaidClass(spec, { maxTypes: maxTypes || Infinity });
+      const xlsxBytes = __AP_MODS.xlsxBuilder.buildXlsxBytes(sheets, { preserveLeadingZeros: true, parseNumbers: true, freezeHeader: true });
+      const conv = __AP_MODS.typeParser.typesToDocxConversation(spec, __AP_MODS.parsers.parseMarkdownToBlocks, { maxTypes: maxTypes || Infinity });
+      const docxBytes = __AP_MODS.docxBuilder.buildDocxBytes(conv, { template: "academic", includePrompts: false });
+      return { spec, sheets, mermaid, xlsxBytes, docxBytes };
+    },
     bundleUrl: BUNDLE_URL,
   };
 
@@ -494,6 +568,7 @@ Table posts {
     renderWordSummary();
     renderSpecPreview();
     renderSchemaPreview();
+    renderTypesPreview();
   }
 
   function renderQuota() {
@@ -727,6 +802,37 @@ Table posts {
     }
   }
 
+  function renderTypesPreview() {
+    const list = $("typesList");
+    if (!list) return;
+    list.replaceChildren();
+    try {
+      parsedTypes = __AP_MODS.typeParser.parseTypes($("typesInput").value || SAMPLE_TYPES.jsonschema);
+      $("typesMeta").textContent = `${parsedTypes.format} · ${parsedTypes.types.length} types · ${parsedTypes.relations.length} refs`;
+      parsedTypes.types.forEach((tp) => {
+        const card = document.createElement("div");
+        card.className = "mini-card";
+        const head = document.createElement("div");
+        head.className = "mini-card-head";
+        const tag = document.createElement("span");
+        tag.className = "badge badge-pro";
+        tag.textContent = `${tp.kind} · ${tp.fields.length}`;
+        const name = document.createElement("code");
+        name.textContent = tp.name;
+        name.style.fontWeight = "700";
+        const cmt = document.createElement("span");
+        cmt.className = "meta-sm";
+        cmt.textContent = tp.description || "";
+        head.append(tag, name, cmt);
+        card.appendChild(head);
+        list.appendChild(card);
+      });
+    } catch (err) {
+      parsedTypes = null;
+      $("typesMeta").textContent = `Parse error: ${err.message}`;
+    }
+  }
+
   async function activateKey() {
     const input = $("licInput");
     const status = $("licStatus");
@@ -771,15 +877,16 @@ Table posts {
     $("wordInput").value = SAMPLE_WORD;
     $("specInput").value = SAMPLE_SPEC.openapi;
     if ($("schemaInput")) $("schemaInput").value = SAMPLE_SCHEMA.mysql;
+    if ($("typesInput")) $("typesInput").value = SAMPLE_TYPES.jsonschema;
 
     // Tab switching
     document.querySelectorAll("[data-tab]").forEach((btn) => {
       btn.addEventListener("click", () => switchTab(btn.getAttribute("data-tab")));
     });
 
-    // Honor URL hash (#slides, #excel, #word, #spec, #schema) so SEO pages jump straight into the right tab
+    // Honor URL hash (#slides, #excel, #word, #spec, #schema, #types)
     const h = String(window.location.hash || "").replace(/^#/, "");
-    if (["slides", "excel", "word", "spec", "schema"].includes(h)) activeTab = h;
+    if (["slides", "excel", "word", "spec", "schema", "types"].includes(h)) activeTab = h;
 
     // Hide self-download links when opened locally from file://
     if (window.location.protocol === "file:") {
@@ -800,6 +907,7 @@ Table posts {
     $("wordInput").addEventListener("input", renderWordSummary);
     $("specInput").addEventListener("input", renderSpecPreview);
     if ($("schemaInput")) $("schemaInput").addEventListener("input", renderSchemaPreview);
+    if ($("typesInput")) $("typesInput").addEventListener("input", renderTypesPreview);
 
     // Samples & local file opens
     $("slidesSampleBtn").addEventListener("click", () => { $("slidesInput").value = SAMPLE_SLIDES; renderSlidesPreview(); });
@@ -851,6 +959,20 @@ Table posts {
       $("schemaFileInput").addEventListener("change", async (e) => {
         const f = e.target.files && e.target.files[0]; if (!f) return;
         $("schemaInput").value = await f.text(); renderSchemaPreview();
+      });
+    }
+    document.querySelectorAll("[data-types-sample]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const kind = btn.getAttribute("data-types-sample");
+        document.querySelectorAll("[data-types-sample]").forEach((b) => b.classList.toggle("active", b === btn));
+        $("typesInput").value = SAMPLE_TYPES[kind];
+        renderTypesPreview();
+      });
+    });
+    if ($("typesFileInput")) {
+      $("typesFileInput").addEventListener("change", async (e) => {
+        const f = e.target.files && e.target.files[0]; if (!f) return;
+        $("typesInput").value = await f.text(); renderTypesPreview();
       });
     }
 
@@ -986,6 +1108,45 @@ Table posts {
       $("copySchemaMermaidBtn").addEventListener("click", async () => {
         if (!parsedSchema) return;
         try { await navigator.clipboard.writeText(__AP_MODS.schemaParser.schemaToMermaidEr(parsedSchema)); toast("Copied Mermaid erDiagram."); }
+        catch { toast("Clipboard blocked; export .md instead.", true); }
+      });
+    }
+
+    // TypeSnap exports
+    if ($("dlTypesDocxBtn")) {
+      $("dlTypesDocxBtn").addEventListener("click", () => {
+        if (!canUse("types").allowed) { toast(t("limitReached"), true); return; }
+        if (!parsedTypes) { toast("Fix JSON Schema / TypeScript / Zod syntax first.", true); return; }
+        const cap = state.isPro ? Infinity : FREE_CAPS.typesMax;
+        const conv = __AP_MODS.typeParser.typesToDocxConversation(parsedTypes, __AP_MODS.parsers.parseMarkdownToBlocks, { maxTypes: cap });
+        const bytes = __AP_MODS.docxBuilder.buildDocxBytes(conv, { template: "academic", includePrompts: false });
+        downloadBlob(bytes, safeFile(parsedTypes.title, "types_spec") + ".docx", "application/vnd.openxmlformats-officedocument.wordprocessingml.document");
+        recordUse("types");
+        toast("Downloaded Word Field Spec (.docx).");
+      });
+    }
+    if ($("dlTypesXlsxBtn")) {
+      $("dlTypesXlsxBtn").addEventListener("click", () => {
+        if (!canUse("types").allowed) { toast(t("limitReached"), true); return; }
+        if (!parsedTypes) { toast("Fix JSON Schema / TypeScript / Zod syntax first.", true); return; }
+        const cap = state.isPro ? Infinity : FREE_CAPS.typesMax;
+        const sheets = __AP_MODS.typeParser.typesToSheets(parsedTypes, { maxTypes: cap });
+        const bytes = __AP_MODS.xlsxBuilder.buildXlsxBytes(sheets, { preserveLeadingZeros: true, parseNumbers: true, freezeHeader: true });
+        downloadBlob(bytes, safeFile(parsedTypes.title, "types_matrix") + ".xlsx", "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet");
+        recordUse("types");
+        toast("Downloaded 4-sheet Excel Field Matrix (.xlsx).");
+      });
+    }
+    if ($("dlTypesMdBtn")) {
+      $("dlTypesMdBtn").addEventListener("click", () => {
+        if (!parsedTypes) return;
+        downloadBlob(__AP_MODS.typeParser.typesToMarkdown(parsedTypes), safeFile(parsedTypes.title, "types_spec") + ".md", "text/markdown;charset=utf-8");
+      });
+    }
+    if ($("copyTypesMermaidBtn")) {
+      $("copyTypesMermaidBtn").addEventListener("click", async () => {
+        if (!parsedTypes) return;
+        try { await navigator.clipboard.writeText(__AP_MODS.typeParser.typesToMermaidClass(parsedTypes)); toast("Copied Mermaid classDiagram."); }
         catch { toast("Clipboard blocked; export .md instead.", true); }
       });
     }

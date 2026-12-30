@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
 const WS = path.resolve(ROOT, "..");
-const VERSION = "1.1.0";
+const VERSION = "1.2.0";
 const SITE_URL = "https://lang-d.github.io/agentpulse-suite";
 const INDEXNOW_KEY = "8d4f2a9c7e1b46a39d0c5e8b2f1a7c34";
 const BUNDLE_URL = "https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk";
@@ -26,6 +26,7 @@ const MODULES = [
   { id: "pptxBuilder", file: path.join(WS, "engine5_slidesnap_ext/docs/app/pptx_builder.js"), imports: { "./zip_builder.js": "zipBuilder", "./slide_parser.js": "slideParser" } },
   { id: "apiSpecParser", file: path.join(WS, "engine8_specsnap/docs/app/api_spec_parser.js"), imports: {} },
   { id: "schemaParser", file: path.join(WS, "engine11_schemasnap/src/schema_parser.js"), imports: {} },
+  { id: "typeParser", file: path.join(WS, "engine12_typesnap/src/type_parser.js"), imports: {} },
 ];
 
 function wrapModule(mod) {
@@ -77,7 +78,7 @@ function buildAppBodyHtml() {
 <main class="wrap">
   <section class="hero-strip">
     <div>
-      <h1 data-i18n="heroTitle">Five Zero-Dependency Office Engines. One Portable HTML File.</h1>
+      <h1 data-i18n="heroTitle">Six Zero-Dependency Office Engines. One Portable HTML File.</h1>
       <p data-i18n="heroDesc">Runs straight inside your browser or offline from a USB drive — no browser extension install, no server uploads, no monthly subscription.</p>
     </div>
     <div class="hero-badges">
@@ -109,6 +110,10 @@ function buildAppBodyHtml() {
     <button type="button" class="tab-card" data-tab="schema">
       <strong data-i18n="tabSchemaTitle">SchemaSnap · DB Dict</strong>
       <span data-i18n="tabSchemaSub">SQL / Prisma / DBML → Word &amp; Excel</span>
+    </button>
+    <button type="button" class="tab-card" data-tab="types">
+      <strong data-i18n="tabTypesTitle">TypeSnap · Type Spec</strong>
+      <span data-i18n="tabTypesSub">JSON Schema / TS / Zod → Word &amp; Excel</span>
     </button>
   </nav>
 
@@ -279,18 +284,49 @@ function buildAppBodyHtml() {
     </div>
   </section>
 
+  <!-- TYPESNAP PANEL -->
+  <section class="panel" data-panel="types">
+    <div class="grid-2">
+      <div>
+        <div class="toolbar">
+          <label class="field-label" for="typesInput" data-i18n="typesLabel">JSON Schema (Draft-07/2020-12), TypeScript interfaces/enums, or Zod</label>
+          <div class="btn-group">
+            <button type="button" class="btn active" data-types-sample="jsonschema">JSON Schema</button>
+            <button type="button" class="btn" data-types-sample="typescript">TypeScript</button>
+            <button type="button" class="btn" data-types-sample="zod">Zod</button>
+            <label class="btn file-btn"><span data-i18n="uploadBtn">Open Local File</span><input type="file" id="typesFileInput" accept=".json,.ts,.tsx,.txt"></label>
+          </div>
+        </div>
+        <textarea class="editor" id="typesInput" spellcheck="false"></textarea>
+        <div class="action-bar">
+          <button type="button" class="btn btn-primary" id="dlTypesDocxBtn" data-i18n="dlTypesDocx">Export Word Field Spec (.docx)</button>
+          <button type="button" class="btn btn-emerald" id="dlTypesXlsxBtn" data-i18n="dlTypesXlsx">Export 4-Sheet Excel Matrix (.xlsx)</button>
+          <button type="button" class="btn" id="dlTypesMdBtn" data-i18n="dlMd">Export .md</button>
+          <button type="button" class="btn" id="copyTypesMermaidBtn" data-i18n="copyClassMermaid">Copy Mermaid Class</button>
+        </div>
+      </div>
+      <div class="side-box">
+        <div class="side-head">
+          <strong data-i18n="typesPreview">Parsed Types &amp; Schemas</strong>
+          <span class="meta-sm" id="typesMeta">0 types</span>
+        </div>
+        <div class="preview-list" id="typesList"></div>
+      </div>
+    </div>
+  </section>
+
   <!-- UNIFIED LICENSE -->
   <section class="license-card">
     <div class="license-grid">
       <div>
-        <h2 data-i18n="licTitle">One Lifetime Key Unlocks All 5 Tools (Web, Portable HTML, VS Code, Edge &amp; Firefox)</h2>
-        <p data-i18n="licDesc">Free tier lets you test real exports every day with zero sign-up. Need unlimited decks, rows, endpoints, tables, and all Pro themes? Grab the All-Access Pro Bundle ($24.90 once, save 34% vs. 3 singles — SpecSnap &amp; SchemaSnap included).</p>
+        <h2 data-i18n="licTitle">One Lifetime Key Unlocks All 6 Tools (Web, Portable HTML, VS Code, Edge &amp; Firefox)</h2>
+        <p data-i18n="licDesc">Free tier lets you test real exports every day with zero sign-up. Need unlimited decks, rows, endpoints, tables, types, and all Pro themes? Grab the All-Access Pro Bundle ($24.90 once, save 34% vs. 3 singles — SpecSnap, SchemaSnap &amp; TypeSnap included).</p>
         <div class="single-links">
           <span data-i18n="singlePrefix">Or buy one tool individually:</span>
           <a href="https://www.creem.io/product/prod_6ISWKwTudwTnpB5vGsYQwN" target="_blank" rel="noopener">Chat2Office ($9.90)</a>
           <a href="https://www.creem.io/product/prod_79DNaxPBOszkiGXMWEFqNv" target="_blank" rel="noopener">TableSnap ($12.90)</a>
           <a href="https://www.creem.io/product/prod_2MrXJfu2EbZ429RIB7BkLB" target="_blank" rel="noopener">SlideSnap ($14.90)</a>
-          <a href="${BUNDLE_URL}" target="_blank" rel="noopener">All-Access + SpecSnap + SchemaSnap ($24.90)</a>
+          <a href="${BUNDLE_URL}" target="_blank" rel="noopener">All-Access + SpecSnap + SchemaSnap + TypeSnap ($24.90)</a>
         </div>
       </div>
       <div>
@@ -326,6 +362,7 @@ function buildAppBodyHtml() {
     <a href="https://chat2office.doushahelp.win/" target="_blank" rel="noopener">Chat2Office</a>
     <a href="https://lang-d.github.io/specsnap/" target="_blank" rel="noopener">SpecSnap</a>
     <a href="https://lang-d.github.io/schemasnap/" target="_blank" rel="noopener">SchemaSnap</a>
+    <a href="https://lang-d.github.io/typesnap/" target="_blank" rel="noopener">TypeSnap</a>
     <a href="${STORE_URL}" target="_blank" rel="noopener">Storefront</a>
     <a href="https://github.com/lang-d/agentpulse-suite" target="_blank" rel="noopener">GitHub</a>
     <a href="https://lang-d.github.io/agentpulse-suite/offline-office-suite-zh.html">中文说明</a>
@@ -355,11 +392,11 @@ function buildJsonLd(title, desc, url, isZh) {
       {
         "@type": "FAQPage",
         mainEntity: isZh ? [
-          { "@type": "Question", name: "真的可以不联网、不装插件直接使用吗？", acceptedAnswer: { "@type": "Answer", text: "可以。下载单文件 AgentPulse_Portable_Suite_v1.1.0.html 后双击即可在任何现代浏览器中离线运行，所有 PPTX、XLSX 和 DOCX 均在本机内存生成，零外部 CDN，零文档上传。" } },
-          { "@type": "Question", name: "一个永久授权码能用在哪些端？", acceptedAnswer: { "@type": "Answer", text: "$24.90 全家桶永久买断码可同时解锁本离线 HTML 套件、在线网页版、Edge/Firefox 浏览器扩展及 VS Code 扩展的全部 5 大工具。" } },
+          { "@type": "Question", name: "真的可以不联网、不装插件直接使用吗？", acceptedAnswer: { "@type": "Answer", text: "可以。下载单文件 AgentPulse_Portable_Suite_v1.2.0.html 后双击即可在任何现代浏览器中离线运行，所有 PPTX、XLSX 和 DOCX 均在本机内存生成，零外部 CDN，零文档上传。" } },
+          { "@type": "Question", name: "一个永久授权码能用在哪些端？", acceptedAnswer: { "@type": "Answer", text: "$24.90 全家桶永久买断码可同时解锁本离线 HTML 套件、在线网页版、Edge/Firefox 浏览器扩展及 VS Code 扩展的全部 6 大工具。" } },
         ] : [
-          { "@type": "Question", name: "Does this really work offline without installing an extension?", acceptedAnswer: { "@type": "Answer", text: "Yes. Download the single AgentPulse_Portable_Suite_v1.1.0.html file and double-click it in any modern browser. All PPTX, XLSX, and DOCX files compile locally in memory with zero CDN requests and zero file uploads." } },
-          { "@type": "Question", name: "What does the $24.90 lifetime license cover?", acceptedAnswer: { "@type": "Answer", text: "One Creem license key unlocks unlimited exports across SlideSnap, TableSnap, Chat2Office, SpecSnap, and SchemaSnap on this Portable Suite, Web apps, Edge/Firefox extensions, and VS Code." } },
+          { "@type": "Question", name: "Does this really work offline without installing an extension?", acceptedAnswer: { "@type": "Answer", text: "Yes. Download the single AgentPulse_Portable_Suite_v1.2.0.html file and double-click it in any modern browser. All PPTX, XLSX, and DOCX files compile locally in memory with zero CDN requests and zero file uploads." } },
+          { "@type": "Question", name: "What does the $24.90 lifetime license cover?", acceptedAnswer: { "@type": "Answer", text: "One Creem license key unlocks unlimited exports across SlideSnap, TableSnap, Chat2Office, SpecSnap, SchemaSnap, and TypeSnap on this Portable Suite, Web apps, Edge/Firefox extensions, and VS Code." } },
         ],
       },
     ],
@@ -497,6 +534,14 @@ function main() {
       notice: "Focused Tool: <strong>Offline SQL / Prisma / DBML → Word &amp; 4-Sheet Excel Data Dictionary + Mermaid ER</strong>. Zero database upload required. <a href=\"./#schema\">Jump to DB Dict tab →</a>",
     },
     {
+      slug: "offline-json-schema-typescript-zod-to-word-excel.html",
+      lang: "en",
+      hash: "#types",
+      title: "Offline JSON Schema, TypeScript & Zod to Word (.docx) & Excel (.xlsx) | AgentPulse",
+      desc: "Convert JSON Schema Draft-07/2020-12, TypeScript interfaces/enums, and Zod schemas into editable Word field specs, 4-sheet Excel matrices, and Mermaid classDiagram offline.",
+      notice: "Focused Tool: <strong>Offline JSON Schema / TypeScript / Zod → Word &amp; 4-Sheet Excel Field Matrix + Mermaid Class</strong>. Zero uploads. <a href=\"./#types\">Jump to Type Spec tab →</a>",
+    },
+    {
       slug: "offline-office-suite-zh.html",
       lang: "zh-CN",
       hash: "#slides",
@@ -515,8 +560,8 @@ function main() {
       css,
       bundleJs,
       uiJs: uiJs.replace(
-        'if (["slides", "excel", "word", "spec", "schema"].includes(h)) activeTab = h;',
-        `if (["slides", "excel", "word", "spec", "schema"].includes(h)) activeTab = h; else activeTab = "${p.hash.slice(1)}";`
+        'if (["slides", "excel", "word", "spec", "schema", "types"].includes(h)) activeTab = h;',
+        `if (["slides", "excel", "word", "spec", "schema", "types"].includes(h)) activeTab = h; else activeTab = "${p.hash.slice(1)}";`
       ) + (p.lang === "zh-CN" ? '\n(function(){ try { if(!localStorage.getItem("agentpulse_suite_state_v1")){ const b=document.getElementById("langToggle"); if(b && b.textContent==="中文") b.click(); } } catch(e){} })();\n' : ""),
       notice: p.notice,
     });
@@ -560,6 +605,7 @@ function main() {
       "   node cli/agentpulse-cli.mjs word   notes.md out.docx",
       "   node cli/agentpulse-cli.mjs spec   openapi.json out_prefix",
       "   node cli/agentpulse-cli.mjs schema schema.sql out_prefix",
+      "   node cli/agentpulse-cli.mjs types  schema.ts out_prefix",
       "",
       "3) PRO LICENSE (Optional — one-time $24.90 lifetime bundle):",
       `   ${BUNDLE_URL}`,
@@ -582,6 +628,7 @@ function main() {
       "   node cli/agentpulse-cli.mjs word   notes.md out.docx",
       "   node cli/agentpulse-cli.mjs spec   openapi.json out_prefix",
       "   node cli/agentpulse-cli.mjs schema schema.sql out_prefix",
+      "   node cli/agentpulse-cli.mjs types  schema.ts out_prefix",
       `3) 全家桶永久授权（一次性 $24.90，一码多端通用）：${BUNDLE_URL}`,
       "",
     ].join("\n"),

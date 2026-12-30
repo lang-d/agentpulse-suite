@@ -192,8 +192,8 @@ html, body {
 
 .tabs {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 10px;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
   margin-bottom: 14px;
 }
 
@@ -550,6 +550,9 @@ footer a { color: var(--blue-dark); text-decoration: none; margin: 0 6px; }
 }
 .toast.err { background: #991b1b; }
 
+@media (max-width: 1120px) {
+  .tabs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
 @media (max-width: 920px) {
   .tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .grid-2, .license-grid, .seo-band { grid-template-columns: 1fr; }
