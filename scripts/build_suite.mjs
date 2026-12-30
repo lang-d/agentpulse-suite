@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
 const WS = path.resolve(ROOT, "..");
-const VERSION = "1.0.0";
+const VERSION = "1.1.0";
 const SITE_URL = "https://lang-d.github.io/agentpulse-suite";
 const INDEXNOW_KEY = "8d4f2a9c7e1b46a39d0c5e8b2f1a7c34";
 const BUNDLE_URL = "https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk";
@@ -24,6 +24,7 @@ const MODULES = [
   { id: "slideParser", file: path.join(WS, "engine5_slidesnap_ext/docs/app/slide_parser.js"), imports: {} },
   { id: "pptxBuilder", file: path.join(WS, "engine5_slidesnap_ext/docs/app/pptx_builder.js"), imports: { "./zip_builder.js": "zipBuilder", "./slide_parser.js": "slideParser" } },
   { id: "apiSpecParser", file: path.join(WS, "engine8_specsnap/docs/app/api_spec_parser.js"), imports: {} },
+  { id: "schemaParser", file: path.join(WS, "engine11_schemasnap/src/schema_parser.js"), imports: {} },
 ];
 
 function wrapModule(mod) {
@@ -75,7 +76,7 @@ function buildAppBodyHtml() {
 <main class="wrap">
   <section class="hero-strip">
     <div>
-      <h1 data-i18n="heroTitle">Four Zero-Dependency Office Engines. One Portable HTML File.</h1>
+      <h1 data-i18n="heroTitle">Five Zero-Dependency Office Engines. One Portable HTML File.</h1>
       <p data-i18n="heroDesc">Runs straight inside your browser or offline from a USB drive — no browser extension install, no server uploads, no monthly subscription.</p>
     </div>
     <div class="hero-badges">
@@ -103,6 +104,10 @@ function buildAppBodyHtml() {
     <button type="button" class="tab-card" data-tab="spec">
       <strong data-i18n="tabSpecTitle">SpecSnap · API Docs</strong>
       <span data-i18n="tabSpecSub">OpenAPI / Postman → Word &amp; Excel</span>
+    </button>
+    <button type="button" class="tab-card" data-tab="schema">
+      <strong data-i18n="tabSchemaTitle">SchemaSnap · DB Dict</strong>
+      <span data-i18n="tabSchemaSub">SQL / Prisma / DBML → Word &amp; Excel</span>
     </button>
   </nav>
 
@@ -241,18 +246,50 @@ function buildAppBodyHtml() {
     </div>
   </section>
 
+  <!-- SCHEMASNAP PANEL -->
+  <section class="panel" data-panel="schema">
+    <div class="grid-2">
+      <div>
+        <div class="toolbar">
+          <label class="field-label" for="schemaInput" data-i18n="schemaLabel">SQL DDL (MySQL/PG/SQLite), Prisma schema, or DBML</label>
+          <div class="btn-group">
+            <button type="button" class="btn active" data-schema-sample="mysql">MySQL</button>
+            <button type="button" class="btn" data-schema-sample="postgres">PostgreSQL</button>
+            <button type="button" class="btn" data-schema-sample="prisma">Prisma</button>
+            <button type="button" class="btn" data-schema-sample="dbml">DBML</button>
+            <label class="btn file-btn"><span data-i18n="uploadBtn">Open Local File</span><input type="file" id="schemaFileInput" accept=".sql,.prisma,.dbml,.txt"></label>
+          </div>
+        </div>
+        <textarea class="editor" id="schemaInput" spellcheck="false"></textarea>
+        <div class="action-bar">
+          <button type="button" class="btn btn-primary" id="dlSchemaDocxBtn" data-i18n="dlSchemaDocx">Export Word Data Dictionary (.docx)</button>
+          <button type="button" class="btn btn-emerald" id="dlSchemaXlsxBtn" data-i18n="dlSchemaXlsx">Export 4-Sheet Excel Dict (.xlsx)</button>
+          <button type="button" class="btn" id="dlSchemaMdBtn" data-i18n="dlMd">Export .md</button>
+          <button type="button" class="btn" id="copySchemaMermaidBtn" data-i18n="copyMermaid">Copy Mermaid ER</button>
+        </div>
+      </div>
+      <div class="side-box">
+        <div class="side-head">
+          <strong data-i18n="schemaPreview">Parsed Database Tables</strong>
+          <span class="meta-sm" id="schemaMeta">0 tables</span>
+        </div>
+        <div class="preview-list" id="schemaList"></div>
+      </div>
+    </div>
+  </section>
+
   <!-- UNIFIED LICENSE -->
   <section class="license-card">
     <div class="license-grid">
       <div>
-        <h2 data-i18n="licTitle">One Lifetime Key Unlocks All 4 Tools (Web, Portable HTML, VS Code, Edge &amp; Firefox)</h2>
-        <p data-i18n="licDesc">Free tier lets you test real exports every day with zero sign-up. Need unlimited decks, rows, endpoints, and all Pro themes? Grab the All-Access Pro Bundle ($24.90 once, save 34%).</p>
+        <h2 data-i18n="licTitle">One Lifetime Key Unlocks All 5 Tools (Web, Portable HTML, VS Code, Edge &amp; Firefox)</h2>
+        <p data-i18n="licDesc">Free tier lets you test real exports every day with zero sign-up. Need unlimited decks, rows, endpoints, tables, and all Pro themes? Grab the All-Access Pro Bundle ($24.90 once, save 34% vs. 3 singles — SpecSnap &amp; SchemaSnap included).</p>
         <div class="single-links">
           <span data-i18n="singlePrefix">Or buy one tool individually:</span>
           <a href="https://www.creem.io/product/prod_6ISWKwTudwTnpB5vGsYQwN" target="_blank" rel="noopener">Chat2Office ($9.90)</a>
           <a href="https://www.creem.io/product/prod_79DNaxPBOszkiGXMWEFqNv" target="_blank" rel="noopener">TableSnap ($12.90)</a>
           <a href="https://www.creem.io/product/prod_2MrXJfu2EbZ429RIB7BkLB" target="_blank" rel="noopener">SlideSnap ($14.90)</a>
-          <a href="${BUNDLE_URL}" target="_blank" rel="noopener">All-Access + SpecSnap ($24.90)</a>
+          <a href="${BUNDLE_URL}" target="_blank" rel="noopener">All-Access + SpecSnap + SchemaSnap ($24.90)</a>
         </div>
       </div>
       <div>
@@ -287,6 +324,7 @@ function buildAppBodyHtml() {
     <a href="https://tablesnap.doushahelp.win/" target="_blank" rel="noopener">TableSnap</a>
     <a href="https://chat2office.doushahelp.win/" target="_blank" rel="noopener">Chat2Office</a>
     <a href="https://lang-d.github.io/specsnap/" target="_blank" rel="noopener">SpecSnap</a>
+    <a href="https://lang-d.github.io/schemasnap/" target="_blank" rel="noopener">SchemaSnap</a>
     <a href="https://github.com/lang-d/agentpulse-suite" target="_blank" rel="noopener">GitHub</a>
     <a href="https://lang-d.github.io/agentpulse-suite/offline-office-suite-zh.html">中文说明</a>
   </footer>
@@ -315,11 +353,11 @@ function buildJsonLd(title, desc, url, isZh) {
       {
         "@type": "FAQPage",
         mainEntity: isZh ? [
-          { "@type": "Question", name: "真的可以不联网、不装插件直接使用吗？", acceptedAnswer: { "@type": "Answer", text: "可以。下载单文件 AgentPulse_Portable_Suite_v1.0.0.html 后双击即可在任何现代浏览器中离线运行，所有 PPTX、XLSX 和 DOCX 均在本机内存生成，零外部 CDN，零文档上传。" } },
-          { "@type": "Question", name: "一个永久授权码能用在哪些端？", acceptedAnswer: { "@type": "Answer", text: "$24.90 全家桶永久买断码可同时解锁本离线 HTML 套件、在线网页版、Edge/Firefox 浏览器扩展及 VS Code 扩展的全部 4 大工具。" } },
+          { "@type": "Question", name: "真的可以不联网、不装插件直接使用吗？", acceptedAnswer: { "@type": "Answer", text: "可以。下载单文件 AgentPulse_Portable_Suite_v1.1.0.html 后双击即可在任何现代浏览器中离线运行，所有 PPTX、XLSX 和 DOCX 均在本机内存生成，零外部 CDN，零文档上传。" } },
+          { "@type": "Question", name: "一个永久授权码能用在哪些端？", acceptedAnswer: { "@type": "Answer", text: "$24.90 全家桶永久买断码可同时解锁本离线 HTML 套件、在线网页版、Edge/Firefox 浏览器扩展及 VS Code 扩展的全部 5 大工具。" } },
         ] : [
-          { "@type": "Question", name: "Does this really work offline without installing an extension?", acceptedAnswer: { "@type": "Answer", text: "Yes. Download the single AgentPulse_Portable_Suite_v1.0.0.html file and double-click it in any modern browser. All PPTX, XLSX, and DOCX files compile locally in memory with zero CDN requests and zero file uploads." } },
-          { "@type": "Question", name: "What does the $24.90 lifetime license cover?", acceptedAnswer: { "@type": "Answer", text: "One Creem license key unlocks unlimited exports across SlideSnap, TableSnap, Chat2Office, and SpecSnap on this Portable Suite, Web apps, Edge/Firefox extensions, and VS Code." } },
+          { "@type": "Question", name: "Does this really work offline without installing an extension?", acceptedAnswer: { "@type": "Answer", text: "Yes. Download the single AgentPulse_Portable_Suite_v1.1.0.html file and double-click it in any modern browser. All PPTX, XLSX, and DOCX files compile locally in memory with zero CDN requests and zero file uploads." } },
+          { "@type": "Question", name: "What does the $24.90 lifetime license cover?", acceptedAnswer: { "@type": "Answer", text: "One Creem license key unlocks unlimited exports across SlideSnap, TableSnap, Chat2Office, SpecSnap, and SchemaSnap on this Portable Suite, Web apps, Edge/Firefox extensions, and VS Code." } },
         ],
       },
     ],
@@ -401,8 +439,8 @@ function main() {
   // 1. Standalone single-file portable HTML
   const portableName = `AgentPulse_Portable_Suite_v${VERSION}.html`;
   const mainHtml = buildHtmlPage({
-    title: "AgentPulse Portable Suite — Offline Markdown to PPTX, Excel, Word OMML & OpenAPI Docs",
-    desc: "Zero-install single-file HTML toolkit that converts Markdown, AI chats with LaTeX equations, CSV/JSONL, and OpenAPI/Swagger/Postman specs into native .pptx, .xlsx, and .docx locally in your browser.",
+    title: "AgentPulse Portable Suite — Offline Markdown to PPTX, Excel, Word OMML, OpenAPI & SQL Data Dictionary",
+    desc: "Zero-install single-file HTML toolkit that converts Markdown, AI chats with LaTeX equations, CSV/JSONL, OpenAPI/Swagger/Postman specs, and SQL DDL/Prisma/DBML schemas into native .pptx, .xlsx, and .docx locally in your browser.",
     canonical: `${SITE_URL}/`,
     lang: "en",
     css,
@@ -449,12 +487,20 @@ function main() {
       notice: "Focused Tool: <strong>Offline OpenAPI / Swagger / Postman → Word &amp; 4-Sheet Excel</strong>. Ideal for client handover packs and QA sign-off sheets. <a href=\"./#spec\">Jump to API Docs tab →</a>",
     },
     {
+      slug: "offline-sql-to-word-excel-data-dictionary.html",
+      lang: "en",
+      hash: "#schema",
+      title: "Offline SQL DDL, Prisma & DBML to Word (.docx) & Excel (.xlsx) Data Dictionary | AgentPulse",
+      desc: "Turn MySQL, PostgreSQL, SQLite CREATE TABLE DDL, Prisma schema.prisma, and DBML files into editable Word data dictionaries, 4-sheet Excel workbooks, and Mermaid erDiagram offline.",
+      notice: "Focused Tool: <strong>Offline SQL / Prisma / DBML → Word &amp; 4-Sheet Excel Data Dictionary + Mermaid ER</strong>. Zero database upload required. <a href=\"./#schema\">Jump to DB Dict tab →</a>",
+    },
+    {
       slug: "offline-office-suite-zh.html",
       lang: "zh-CN",
       hash: "#slides",
-      title: "离线免安装办公转换套件 — Markdown转PPT、CSV转Excel防丢零、DeepSeek转Word公式、Swagger转Word | AgentPulse",
-      desc: "单文件 HTML 离线运行，内网电脑无需装插件、无需上传文件：支持 Markdown/AI 转原生可编辑 PPTX、CSV/JSONL 转防丢前导零 XLSX、LaTeX 转 Word 可编辑公式、OpenAPI/Postman 转 Word 与 Excel。",
-      notice: "中文专页：<strong>100% 本地离线单文件 HTML 套件</strong>。点击右上角「中文」或直接使用下方 4 个工具选项卡，支持下载本地离线版在公司/高校内网电脑双击即用。",
+      title: "离线免安装办公转换套件 — Markdown转PPT、CSV转Excel防丢零、DeepSeek转Word公式、Swagger与SQL数据字典 | AgentPulse",
+      desc: "单文件 HTML 离线运行，内网电脑无需装插件、无需上传文件：支持 Markdown/AI 转原生可编辑 PPTX、CSV/JSONL 转防丢前导零 XLSX、LaTeX 转 Word 可编辑公式、OpenAPI/Postman 转 Word 与 Excel、SQL/Prisma/DBML 转数据库设计说明书与 Mermaid ER。",
+      notice: "中文专页：<strong>100% 本地离线单文件 HTML 套件（五合一）</strong>。点击右上角「中文」或直接使用下方 5 个工具选项卡，支持下载本地离线版在公司/高校内网电脑双击即用。",
     },
   ];
 
@@ -467,8 +513,8 @@ function main() {
       css,
       bundleJs,
       uiJs: uiJs.replace(
-        'if (["slides", "excel", "word", "spec"].includes(h)) activeTab = h;',
-        `if (["slides", "excel", "word", "spec"].includes(h)) activeTab = h; else activeTab = "${p.hash.slice(1)}";`
+        'if (["slides", "excel", "word", "spec", "schema"].includes(h)) activeTab = h;',
+        `if (["slides", "excel", "word", "spec", "schema"].includes(h)) activeTab = h; else activeTab = "${p.hash.slice(1)}";`
       ) + (p.lang === "zh-CN" ? '\n(function(){ try { if(!localStorage.getItem("agentpulse_suite_state_v1")){ const b=document.getElementById("langToggle"); if(b && b.textContent==="中文") b.click(); } } catch(e){} })();\n' : ""),
       notice: p.notice,
     });
@@ -508,9 +554,10 @@ function main() {
       "",
       "2) OPTIONAL NODE CLI (Node >= 18, zero npm dependencies):",
       "   node cli/agentpulse-cli.mjs slides deck.md out.pptx",
-      "   node cli/agentpulse-cli.mjs excel orders.csv out.xlsx",
-      "   node cli/agentpulse-cli.mjs word notes.md out.docx",
-      "   node cli/agentpulse-cli.mjs spec openapi.json out_prefix",
+      "   node cli/agentpulse-cli.mjs excel  orders.csv out.xlsx",
+      "   node cli/agentpulse-cli.mjs word   notes.md out.docx",
+      "   node cli/agentpulse-cli.mjs spec   openapi.json out_prefix",
+      "   node cli/agentpulse-cli.mjs schema schema.sql out_prefix",
       "",
       "3) PRO LICENSE (Optional — one-time $24.90 lifetime bundle):",
       `   ${BUNDLE_URL}`,
@@ -529,9 +576,10 @@ function main() {
       `1) 免安装网页界面：直接双击打开 ${portableName}，支持断网/内网环境运行，绝不上传任何文档。`,
       "2) 可选 Node 命令行工具（零依赖，需 Node >= 18）：",
       "   node cli/agentpulse-cli.mjs slides deck.md out.pptx",
-      "   node cli/agentpulse-cli.mjs excel orders.csv out.xlsx",
-      "   node cli/agentpulse-cli.mjs word notes.md out.docx",
-      "   node cli/agentpulse-cli.mjs spec openapi.json out_prefix",
+      "   node cli/agentpulse-cli.mjs excel  orders.csv out.xlsx",
+      "   node cli/agentpulse-cli.mjs word   notes.md out.docx",
+      "   node cli/agentpulse-cli.mjs spec   openapi.json out_prefix",
+      "   node cli/agentpulse-cli.mjs schema schema.sql out_prefix",
       `3) 全家桶永久授权（一次性 $24.90，一码多端通用）：${BUNDLE_URL}`,
       "",
     ].join("\n"),

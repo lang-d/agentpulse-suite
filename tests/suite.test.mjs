@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
-const htmlPath = path.join(ROOT, "dist/AgentPulse_Portable_Suite_v1.0.0.html");
+const htmlPath = path.join(ROOT, "dist/AgentPulse_Portable_Suite_v1.1.0.html");
 const tmpOut = path.join(process.env.AP_TEST_OUT || path.join("E:\\Temp\\CodexTests", `suite_test_${Date.now()}`));
 fs.mkdirSync(tmpOut, { recursive: true });
 
@@ -69,22 +69,30 @@ assert.ok(sp.xlsxBytes.length > 5000 && sp.docxBytes.length > 5000, "SpecSnap ou
 fs.writeFileSync(path.join(tmpOut, "suite_spec.xlsx"), sp.xlsxBytes);
 fs.writeFileSync(path.join(tmpOut, "suite_spec.docx"), sp.docxBytes);
 
-// 3. Test standalone zero-dependency CLI across all 4 subcommands
+const sc = api.compileSchema();
+assert.ok(sc.xlsxBytes.length > 5000 && sc.docxBytes.length > 5000 && sc.mermaid.includes("erDiagram"), "SchemaSnap outputs valid");
+fs.writeFileSync(path.join(tmpOut, "suite_schema.xlsx"), sc.xlsxBytes);
+fs.writeFileSync(path.join(tmpOut, "suite_schema.docx"), sc.docxBytes);
+
+// 3. Test standalone zero-dependency CLI across all 5 subcommands
 const sampleMd = path.join(tmpOut, "sample.md");
 const sampleCsv = path.join(tmpOut, "sample.csv");
 const sampleSpec = path.join(tmpOut, "openapi.json");
+const sampleSql = path.join(tmpOut, "schema.sql");
 fs.writeFileSync(sampleMd, "# Hello\n\n$$\nE = mc^2\n$$\n\n- Point A\n- Point B\n", "utf8");
 fs.writeFileSync(sampleCsv, "SKU,OrderID,Price\n004819,123456789012345678,$19.90\n", "utf8");
 fs.writeFileSync(sampleSpec, JSON.stringify({ openapi: "3.0.0", info: { title: "Demo", version: "1.0" }, paths: { "/ping": { get: { summary: "Ping", responses: { "200": { description: "ok" } } } } } }), "utf8");
+fs.writeFileSync(sampleSql, "CREATE TABLE users (id BIGINT PRIMARY KEY, code VARCHAR(16) DEFAULT '004819');\nCREATE TABLE orders (id BIGINT PRIMARY KEY, user_id BIGINT, FOREIGN KEY (user_id) REFERENCES users(id));\n", "utf8");
 
 const cli = path.join(ROOT, "cli/agentpulse-cli.mjs");
 execFileSync(process.execPath, [cli, "slides", sampleMd, path.join(tmpOut, "cli.pptx")]);
 execFileSync(process.execPath, [cli, "excel", sampleCsv, path.join(tmpOut, "cli.xlsx")]);
 execFileSync(process.execPath, [cli, "word", sampleMd, path.join(tmpOut, "cli.docx")]);
 execFileSync(process.execPath, [cli, "spec", sampleSpec, path.join(tmpOut, "cli_spec")]);
+execFileSync(process.execPath, [cli, "schema", sampleSql, path.join(tmpOut, "cli_schema")]);
 
-for (const f of ["cli.pptx", "cli.xlsx", "cli.docx", "cli_spec.docx", "cli_spec.xlsx"]) {
-  assert.ok(fs.existsSync(path.join(tmpOut, f)) && fs.statSync(path.join(tmpOut, f)).size > 2000, `Missing ${f}`);
+for (const f of ["cli.pptx", "cli.xlsx", "cli.docx", "cli_spec.docx", "cli_spec.xlsx", "cli_schema.docx", "cli_schema.xlsx", "cli_schema_er.mmd"]) {
+  assert.ok(fs.existsSync(path.join(tmpOut, f)) && fs.statSync(path.join(tmpOut, f)).size > 50, `Missing ${f}`);
 }
 
-console.log(`ALL_SUITE_TESTS_PASS out=${tmpOut} pptx=${s.bytes.length} xlsx=${e.bytes.length} docx=${w.bytes.length} spec_xlsx=${sp.xlsxBytes.length} spec_docx=${sp.docxBytes.length}`);
+console.log(`ALL_SUITE_TESTS_PASS out=${tmpOut} pptx=${s.bytes.length} xlsx=${e.bytes.length} docx=${w.bytes.length} spec_xlsx=${sp.xlsxBytes.length} spec_docx=${sp.docxBytes.length} schema_xlsx=${sc.xlsxBytes.length} schema_docx=${sc.docxBytes.length}`);

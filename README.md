@@ -1,13 +1,13 @@
-# AgentPulse Portable Suite v1.0.0
+# AgentPulse Portable Suite v1.1.0
 
-**Four zero-dependency Office & API engines inside ONE portable single-file HTML (`218 KB`) + zero-dependency Node CLI.**
+**Five zero-dependency Office, API & Database engines inside ONE portable single-file HTML + zero-dependency Node CLI.**
 
 Works completely offline (even double-clicked from `file://` on a USB drive or IT-locked corporate laptop) — **no browser extension install, no server uploads, no external CDNs, no monthly SaaS subscription**.
 
 - **Live Web Suite & Downloads**: https://lang-d.github.io/agentpulse-suite/
 - **中文专页**: https://lang-d.github.io/agentpulse-suite/offline-office-suite-zh.html
 - **Latest Release (HTML + ZIP + CLI)**: https://github.com/lang-d/agentpulse-suite/releases/latest
-- **All-Access Pro Lifetime Bundle (`$24.90` one-time, save 34%)**: https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk
+- **All-Access Pro Lifetime Bundle (`$24.90` one-time, save 34% vs. 3 singles — SpecSnap & SchemaSnap included)**: https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk
 
 ## What's Included
 
@@ -17,6 +17,7 @@ Works completely offline (even double-clicked from `file://` on a USB drive or I
 | **TableSnap** | CSV, TSV, nested JSONL, Markdown tables | Multi-sheet Excel (`.xlsx`), UTF-8 BOM CSV, TSV, JSON | Preserves leading-zero SKUs (`004819`) & 18-digit order IDs (`123456789012345678`) as exact text |
 | **Chat2Office** | AI responses / Markdown with `$LaTeX$` | Editable Word (`.docx`) + Print/PDF view | Native double-click editable Word OMML equations (`<m:oMath>`), never blurry images |
 | **SpecSnap** | OpenAPI 3.x (JSON/YAML), Swagger 2.0, Postman v2.1 | Word API spec (`.docx`) + 4-sheet Excel QA matrix (`.xlsx`) | `Endpoints`, `Parameters`, `Responses`, `Schemas` sheets + client handover doc |
+| **SchemaSnap** | SQL DDL (MySQL, PostgreSQL, SQLite), Prisma `schema.prisma`, DBML | Word Data Dictionary (`.docx`) + 4-sheet Excel (`.xlsx`) + Mermaid `erDiagram` | `Tables`, `Columns`, `Indexes`, `ForeignKeys` sheets + ER diagram |
 
 ## Zero-Dependency Node CLI (`Node >= 18`)
 
@@ -25,6 +26,7 @@ node cli/agentpulse-cli.mjs slides deck.md out.pptx --theme=navy
 node cli/agentpulse-cli.mjs excel  orders.csv out.xlsx
 node cli/agentpulse-cli.mjs word   notes.md out.docx --template=academic
 node cli/agentpulse-cli.mjs spec   openapi.json out_prefix
+node cli/agentpulse-cli.mjs schema schema.sql out_prefix
 ```
 
 ## Individual Companion Extensions & Web Apps
@@ -33,7 +35,8 @@ node cli/agentpulse-cli.mjs spec   openapi.json out_prefix
 - **TableSnap**: [Web App](https://tablesnap.doushahelp.win/) · [Edge (Live)](https://microsoftedge.microsoft.com/addons/detail/mgcbgaiglliaoaccajflippglcknllco) · [VS Code](https://marketplace.visualstudio.com/items?itemName=agentpulsestudio.tablesnap-xlsx) · [Individual Pro (`$12.90`)](https://www.creem.io/product/prod_79DNaxPBOszkiGXMWEFqNv)
 - **Chat2Office**: [Web App](https://chat2office.doushahelp.win/) · [Edge (Live)](https://microsoftedge.microsoft.com/addons/detail/ajikefgbneajdcgdaogkfiflieachjco) · [VS Code](https://marketplace.visualstudio.com/items?itemName=agentpulsestudio.chat2office-docx) · [Individual Pro (`$9.90`)](https://www.creem.io/product/prod_6ISWKwTudwTnpB5vGsYQwN)
 - **SpecSnap**: [Web App](https://lang-d.github.io/specsnap/) · [Edge (Live)](https://microsoftedge.microsoft.com/addons/detail/jfaclaalhbdfppnmmooedmpfmlkheifh) · [VS Code (Live)](https://marketplace.visualstudio.com/items?itemName=agentpulsestudio.specsnap-api) · [Included in All-Access Bundle (`$24.90`)](https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk)
-- **MCP Server (`io.github.lang-d/agentpulse-office-mcp`)**: [GitHub](https://github.com/lang-d/agentpulse-office-mcp) · [One-Click `.mcpb`](https://github.com/lang-d/agentpulse-office-mcp/releases/download/v1.0.0/agentpulse-office-mcp-1.0.0.mcpb)
+- **SchemaSnap**: [Web App](https://lang-d.github.io/schemasnap/) · [Release v1.0.0 (`.vsix` / `.zip`)](https://github.com/lang-d/schemasnap/releases/tag/v1.0.0) · Firefox AMO in review · [Included in All-Access Bundle (`$24.90`)](https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk)
+- **MCP Server (`io.github.lang-d/agentpulse-office-mcp` `v1.1.0`)**: [GitHub](https://github.com/lang-d/agentpulse-office-mcp) · [One-Click `.mcpb`](https://github.com/lang-d/agentpulse-office-mcp/releases/download/v1.1.0/agentpulse-office-mcp-1.1.0.mcpb)
 
 ## Privacy & Pricing
 
