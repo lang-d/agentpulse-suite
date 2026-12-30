@@ -27,4 +27,4 @@ Built for IT-locked corporate laptops, researchers, analysts, and developers who
 - **100% local processing** — zero external CDNs, zero file uploads, works offline from `file://`.
 - **Free daily tier included** — no sign-up required.
 - **Also includes**: 7-tool zero-dep **AgentPulse Office MCP Server v1.2.0** (`io.github.lang-d/agentpulse-office-mcp`).
-- **All-Access Pro Lifetime Bundle ($24.90 one-time)**: unlocks unlimited exports across all 6 tools, 7 Web Apps, this 6-in-1 Portable Suite v1.2.0, Edge/Firefox extensions, and VS Code → https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk
+- **All-Access Pro Lifetime Bundle ($24.90 one-time · tax included · 14-day full refund · Cards, Apple Pay & Alipay)**: unlocks unlimited exports across all 6 tools, 7 Web Apps, this 6-in-1 Portable Suite v1.2.0, Edge/Firefox extensions, and VS Code → https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk
