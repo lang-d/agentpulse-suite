@@ -58,6 +58,7 @@ function escapeInlineScript(js) {
 
 function buildAppBodyHtml() {
   return `
+<div class="ny27-bar" style="background:linear-gradient(90deg,#7c2d12,#b45309,#0f766e);color:#fff;font:600 12.5px/1.35 system-ui,-apple-system,sans-serif;text-align:center;padding:8px 14px;">🎉 New Year 2027 Launch (ends Jan 6 · max 25): code <code style="background:rgba(255,255,255,.22);padding:2px 6px;border-radius:4px;font-weight:800;letter-spacing:.4px;">NEWYEAR27</code> = <strong>20% off</strong> → <strong style="color:#fde68a;">$19.92</strong> All-Access 6-Tool Pro (regular $24.90 · tax incl.) · <a href="${BUNDLE_URL}" target="_blank" rel="noopener" style="color:#fef08a;text-decoration:underline;font-weight:700;">Claim 20% off →</a></div>
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="#slides">
@@ -70,7 +71,7 @@ function buildAppBodyHtml() {
     <div class="top-actions">
       <span class="pill-offline" data-i18n="offlinePill">100% Local Processing · No Uploads</span>
       <button type="button" class="lang-btn" id="langToggle" data-i18n="langLabel">中文</button>
-      <a class="cta-top" href="${BUNDLE_URL}" target="_blank" rel="noopener" data-i18n="topCta">Unlock All-Access Pro — $24.90</a>
+      <a class="cta-top" href="${BUNDLE_URL}" target="_blank" rel="noopener" data-i18n="topCta">Pro $19.92 w/ NEWYEAR27</a>
     </div>
   </div>
 </header>
