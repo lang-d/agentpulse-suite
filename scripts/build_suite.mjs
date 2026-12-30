@@ -10,6 +10,7 @@ const VERSION = "1.1.0";
 const SITE_URL = "https://lang-d.github.io/agentpulse-suite";
 const INDEXNOW_KEY = "8d4f2a9c7e1b46a39d0c5e8b2f1a7c34";
 const BUNDLE_URL = "https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk";
+const STORE_URL = "https://www.creem.io/stores/chat2office";
 
 const MODULES = [
   { id: "omml", file: path.join(WS, "engine3_chat2office_ext/docs/app/omml.js"), imports: {} },
@@ -325,6 +326,7 @@ function buildAppBodyHtml() {
     <a href="https://chat2office.doushahelp.win/" target="_blank" rel="noopener">Chat2Office</a>
     <a href="https://lang-d.github.io/specsnap/" target="_blank" rel="noopener">SpecSnap</a>
     <a href="https://lang-d.github.io/schemasnap/" target="_blank" rel="noopener">SchemaSnap</a>
+    <a href="${STORE_URL}" target="_blank" rel="noopener">Storefront</a>
     <a href="https://github.com/lang-d/agentpulse-suite" target="_blank" rel="noopener">GitHub</a>
     <a href="https://lang-d.github.io/agentpulse-suite/offline-office-suite-zh.html">中文说明</a>
   </footer>
