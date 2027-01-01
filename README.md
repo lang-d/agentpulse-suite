@@ -1,8 +1,10 @@
 # AgentPulse Portable Suite v1.1.0
-[All 5 Pro Tools Bundle ($24.90)](https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk) · [Creem Storefront](https://www.creem.io/stores/chat2office) · [Offline Suite](https://lang-d.github.io/agentpulse-suite/) · [MCP Server](https://github.com/lang-d/agentpulse-office-mcp)
+[All 6 Pro Tools — $19.92 w/ NEWYEAR27 (reg. $24.90)](https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk) · [Portable Suite on itch.io](https://lang-d.itch.io/agentpulse-portable-suite) · [LobeHub MCP](https://lobehub.com/mcp/lang-d-agentpulse-office-mcp) · [Creem Storefront](https://www.creem.io/stores/chat2office) · [Offline Suite](https://lang-d.github.io/agentpulse-suite/) · [MCP Server](https://github.com/lang-d/agentpulse-office-mcp)
 
 
 **Six zero-dependency Office, API, Database & Type engines inside ONE portable single-file HTML + zero-dependency Node CLI.**
+
+> **New Year 2027 Launch Offer (ends Jan 6, max 25 redemptions):** use code **`NEWYEAR27`** for **20% off -> `$19.92` flat** (tax included, regular `$24.90` one-time). **[All-Access Pro Bundle (All 6 Tools + MCP)](https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk)** · [Portable Suite on itch.io](https://lang-d.itch.io/agentpulse-portable-suite) · [LobeHub MCP](https://lobehub.com/mcp/lang-d-agentpulse-office-mcp) · [Creem Storefront](https://www.creem.io/stores/chat2office)
 
 Works completely offline (even double-clicked from `file://` on a USB drive or IT-locked corporate laptop) — **no browser extension install, no server uploads, no external CDNs, no monthly SaaS subscription**.
 
