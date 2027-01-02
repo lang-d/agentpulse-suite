@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
 const WS = path.resolve(ROOT, "..");
-const VERSION = "1.2.0";
+const VERSION = "1.2.1";
 const SITE_URL = "https://lang-d.github.io/agentpulse-suite";
 const INDEXNOW_KEY = "8d4f2a9c7e1b46a39d0c5e8b2f1a7c34";
 const BUNDLE_URL = "https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk";
@@ -58,7 +58,7 @@ function escapeInlineScript(js) {
 
 function buildAppBodyHtml() {
   return `
-<div class="ny27-bar" style="background:linear-gradient(90deg,#7c2d12,#b45309,#0f766e);color:#fff;font:600 12.5px/1.35 system-ui,-apple-system,sans-serif;text-align:center;padding:8px 14px;">🎉 New Year 2027 Launch (ends Jan 6 · max 25): code <code style="background:rgba(255,255,255,.22);padding:2px 6px;border-radius:4px;font-weight:800;letter-spacing:.4px;">NEWYEAR27</code> = <strong>20% off</strong> → <strong style="color:#fde68a;">$19.92</strong> All-Access 6-Tool Pro (regular $24.90 · tax incl.) · <a href="${BUNDLE_URL}" target="_blank" rel="noopener" style="color:#fef08a;text-decoration:underline;font-weight:700;">Claim 20% off →</a></div>
+<div class="ny27-bar" style="background:linear-gradient(90deg,#7c2d12,#b45309,#0f766e);color:#fff;font:600 12.5px/1.35 system-ui,-apple-system,sans-serif;text-align:center;padding:8px 14px;">🎉 New Year 2027 Price Drop (ends Jan 6 · max 25): <strong style="color:#fde68a;">$14.90</strong> All-Access 6-Tool Pro (tax incl.) · Extra 20% off w/ <code style="background:rgba(255,255,255,.22);padding:2px 6px;border-radius:4px;font-weight:800;letter-spacing:.4px;">NEWYEAR27</code> → <strong style="color:#fde68a;">$11.92</strong> · <a href="${BUNDLE_URL}" target="_blank" rel="noopener" style="color:#fef08a;text-decoration:underline;font-weight:700;">Claim offer →</a></div>
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="#slides">
@@ -71,7 +71,7 @@ function buildAppBodyHtml() {
     <div class="top-actions">
       <span class="pill-offline" data-i18n="offlinePill">100% Local Processing · No Uploads</span>
       <button type="button" class="lang-btn" id="langToggle" data-i18n="langLabel">中文</button>
-      <a class="cta-top" href="${BUNDLE_URL}" target="_blank" rel="noopener" data-i18n="topCta">Pro $19.92 w/ NEWYEAR27</a>
+      <a class="cta-top" href="${BUNDLE_URL}" target="_blank" rel="noopener" data-i18n="topCta">Pro $11.92 w/ NEWYEAR27</a>
     </div>
   </div>
 </header>
@@ -321,20 +321,20 @@ function buildAppBodyHtml() {
     <div class="license-grid">
       <div>
         <h2 data-i18n="licTitle">One Lifetime Key Unlocks All 6 Tools (Web, Portable HTML, VS Code, Edge &amp; Firefox)</h2>
-        <p data-i18n="licDesc">Free tier lets you test real exports every day with zero sign-up. Need unlimited decks, rows, endpoints, tables, types, and all Pro themes? Grab the All-Access Pro Bundle ($24.90 once, tax included · 14-day full refund · Cards, Apple Pay &amp; Alipay — save 34% vs. 3 singles, SpecSnap, SchemaSnap &amp; TypeSnap included).</p>
+        <p data-i18n="licDesc">Free tier lets you test real exports every day with zero sign-up. Need unlimited decks, rows, endpoints, tables, types, and all Pro themes? Grab the All-Access Pro Bundle ($14.90 once, $11.92 w/ NEWYEAR27 until Jan 6 · tax included · 14-day full refund · Cards, Apple Pay &amp; Alipay — SpecSnap, SchemaSnap &amp; TypeSnap included).</p>
         <div class="single-links">
           <span data-i18n="singlePrefix">Or buy one tool individually:</span>
-          <a href="https://www.creem.io/product/prod_6ISWKwTudwTnpB5vGsYQwN" target="_blank" rel="noopener">Chat2Office ($9.90)</a>
-          <a href="https://www.creem.io/product/prod_79DNaxPBOszkiGXMWEFqNv" target="_blank" rel="noopener">TableSnap ($12.90)</a>
-          <a href="https://www.creem.io/product/prod_2MrXJfu2EbZ429RIB7BkLB" target="_blank" rel="noopener">SlideSnap ($14.90)</a>
-          <a href="${BUNDLE_URL}" target="_blank" rel="noopener">All-Access + SpecSnap + SchemaSnap + TypeSnap ($24.90)</a>
+          <a href="https://www.creem.io/product/prod_6ISWKwTudwTnpB5vGsYQwN" target="_blank" rel="noopener">Chat2Office ($4.90)</a>
+          <a href="https://www.creem.io/product/prod_79DNaxPBOszkiGXMWEFqNv" target="_blank" rel="noopener">TableSnap ($6.90)</a>
+          <a href="https://www.creem.io/product/prod_2MrXJfu2EbZ429RIB7BkLB" target="_blank" rel="noopener">SlideSnap ($7.90)</a>
+          <a href="${BUNDLE_URL}" target="_blank" rel="noopener">All-Access + SpecSnap + SchemaSnap + TypeSnap ($14.90)</a>
         </div>
       </div>
       <div>
         <div class="key-row">
           <input type="text" id="licInput" data-i18n-ph="licPlaceholder" placeholder="Enter Creem License Key">
           <button type="button" class="btn btn-primary" id="licActivateBtn" data-i18n="licActivate">Activate Pro Key</button>
-          <a class="btn btn-emerald" href="${BUNDLE_URL}" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center;" data-i18n="licBuy">Get Bundle — $24.90 Once</a>
+          <a class="btn btn-emerald" href="${BUNDLE_URL}" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center;" data-i18n="licBuy">Get Bundle — $14.90 Once</a>
         </div>
         <div class="meta-sm" id="licStatus" style="margin-top:6px;"></div>
       </div>
@@ -352,7 +352,7 @@ function buildAppBodyHtml() {
     </article>
     <article class="seo-card">
       <h3 data-i18n="card3Title">One-Time Pricing, No SaaS Lock-In</h3>
-      <p data-i18n="card3Desc">Replace monthly cloud subscriptions with a single $24.90 lifetime license across Portable HTML, Edge/Firefox, and VS Code.</p>
+      <p data-i18n="card3Desc">Replace monthly cloud subscriptions with a single $14.90 lifetime license across Portable HTML, Edge/Firefox, and VS Code.</p>
     </article>
   </section>
 
@@ -387,17 +387,17 @@ function buildJsonLd(title, desc, url, isZh) {
         inLanguage: isZh ? "zh-CN" : "en",
         offers: [
           { "@type": "Offer", price: "0", priceCurrency: "USD", name: "Free Daily Tier" },
-          { "@type": "Offer", price: "24.90", priceCurrency: "USD", name: "All-Access Pro Lifetime Bundle", url: BUNDLE_URL },
+          { "@type": "Offer", price: "14.90", priceCurrency: "USD", name: "All-Access Pro Lifetime Bundle", url: BUNDLE_URL },
         ],
       },
       {
         "@type": "FAQPage",
         mainEntity: isZh ? [
-          { "@type": "Question", name: "真的可以不联网、不装插件直接使用吗？", acceptedAnswer: { "@type": "Answer", text: "可以。下载单文件 AgentPulse_Portable_Suite_v1.2.0.html 后双击即可在任何现代浏览器中离线运行，所有 PPTX、XLSX 和 DOCX 均在本机内存生成，零外部 CDN，零文档上传。" } },
-          { "@type": "Question", name: "一个永久授权码能用在哪些端？", acceptedAnswer: { "@type": "Answer", text: "$24.90 全家桶永久买断码可同时解锁本离线 HTML 套件、在线网页版、Edge/Firefox 浏览器扩展及 VS Code 扩展的全部 6 大工具。" } },
+          { "@type": "Question", name: "真的可以不联网、不装插件直接使用吗？", acceptedAnswer: { "@type": "Answer", text: "可以。下载单文件 AgentPulse_Portable_Suite_v1.2.1.html 后双击即可在任何现代浏览器中离线运行，所有 PPTX、XLSX 和 DOCX 均在本机内存生成，零外部 CDN，零文档上传。" } },
+          { "@type": "Question", name: "一个永久授权码能用在哪些端？", acceptedAnswer: { "@type": "Answer", text: "$14.90 全家桶永久买断码（用码 NEWYEAR27 折后 $11.92）可同时解锁本离线 HTML 套件、在线网页版、Edge/Firefox 浏览器扩展及 VS Code 扩展的全部 6 大工具。" } },
         ] : [
-          { "@type": "Question", name: "Does this really work offline without installing an extension?", acceptedAnswer: { "@type": "Answer", text: "Yes. Download the single AgentPulse_Portable_Suite_v1.2.0.html file and double-click it in any modern browser. All PPTX, XLSX, and DOCX files compile locally in memory with zero CDN requests and zero file uploads." } },
-          { "@type": "Question", name: "What does the $24.90 lifetime license cover?", acceptedAnswer: { "@type": "Answer", text: "One Creem license key unlocks unlimited exports across SlideSnap, TableSnap, Chat2Office, SpecSnap, SchemaSnap, and TypeSnap on this Portable Suite, Web apps, Edge/Firefox extensions, and VS Code." } },
+          { "@type": "Question", name: "Does this really work offline without installing an extension?", acceptedAnswer: { "@type": "Answer", text: "Yes. Download the single AgentPulse_Portable_Suite_v1.2.1.html file and double-click it in any modern browser. All PPTX, XLSX, and DOCX files compile locally in memory with zero CDN requests and zero file uploads." } },
+          { "@type": "Question", name: "What does the $14.90 lifetime license cover?", acceptedAnswer: { "@type": "Answer", text: "One Creem license key unlocks unlimited exports across SlideSnap, TableSnap, Chat2Office, SpecSnap, SchemaSnap, and TypeSnap on this Portable Suite, Web apps, Edge/Firefox extensions, and VS Code." } },
         ],
       },
     ],
@@ -577,7 +577,7 @@ function main() {
   fs.writeFileSync(path.join(docsDir, "sitemap.xml"), sitemap, "utf8");
   fs.writeFileSync(
     path.join(docsDir, "README.md"),
-    `# AgentPulse Portable Suite\n\nLive suite & downloads: ${SITE_URL}/\n\nAll-Access Pro Bundle ($24.90 one-time): ${BUNDLE_URL}\n`,
+    `# AgentPulse Portable Suite\n\nLive suite & downloads: ${SITE_URL}/\n\nAll-Access Pro Bundle ($14.90 one-time, $11.92 w/ NEWYEAR27): ${BUNDLE_URL}\n`,
     "utf8"
   );
 
@@ -608,7 +608,7 @@ function main() {
       "   node cli/agentpulse-cli.mjs schema schema.sql out_prefix",
       "   node cli/agentpulse-cli.mjs types  schema.ts out_prefix",
       "",
-      "3) PRO LICENSE (Optional — one-time $24.90 lifetime bundle):",
+      "3) PRO LICENSE (Optional — one-time $14.90 lifetime bundle, $11.92 w/ NEWYEAR27):",
       `   ${BUNDLE_URL}`,
       "   Unlocks unlimited decks, rows, endpoints, and all themes across",
       "   this Portable Suite, Web apps, Edge/Firefox extensions, and VS Code.",
@@ -630,7 +630,7 @@ function main() {
       "   node cli/agentpulse-cli.mjs spec   openapi.json out_prefix",
       "   node cli/agentpulse-cli.mjs schema schema.sql out_prefix",
       "   node cli/agentpulse-cli.mjs types  schema.ts out_prefix",
-      `3) 全家桶永久授权（一次性 $24.90，一码多端通用）：${BUNDLE_URL}`,
+      `3) 全家桶永久授权（一次性 $14.90，用码 NEWYEAR27 折后 $11.92，一码多端通用）：${BUNDLE_URL}`,
       "",
     ].join("\n"),
     "utf8"

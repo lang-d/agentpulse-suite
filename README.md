@@ -1,10 +1,10 @@
-# AgentPulse Portable Suite v1.1.0
-[All 6 Pro Tools — $14.90 (was $24.90 · $11.92 w/ NEWYEAR27)](https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk) · [Portable Suite on itch.io](https://lang-d.itch.io/agentpulse-portable-suite) · [LobeHub MCP](https://lobehub.com/mcp/lang-d-agentpulse-office-mcp) · [Creem Storefront](https://www.creem.io/stores/chat2office) · [Offline Suite](https://lang-d.github.io/agentpulse-suite/) · [MCP Server](https://github.com/lang-d/agentpulse-office-mcp)
+# AgentPulse Portable Suite v1.2.1
+[All 6 Pro Tools — $14.90 ($11.92 w/ NEWYEAR27)](https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk) · [Portable Suite on itch.io](https://lang-d.itch.io/agentpulse-portable-suite) · [LobeHub MCP](https://lobehub.com/mcp/lang-d-agentpulse-office-mcp) · [Creem Storefront](https://www.creem.io/stores/chat2office) · [Offline Suite](https://lang-d.github.io/agentpulse-suite/) · [MCP Server](https://github.com/lang-d/agentpulse-office-mcp)
 
 
 **Six zero-dependency Office, API, Database & Type engines inside ONE portable single-file HTML + zero-dependency Node CLI.**
 
-> **New Year 2027 Price Drop (through Jan 6, no code needed):** All-Access Pro Bundle is now **`$14.90` one-time** (was `$24.90` · tax included · extra 20% off w/ `NEWYEAR27` -> **`$11.92`**). Singles from **`$4.90`**. **[All-Access Pro Bundle (All 6 Tools + MCP)](https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk)** · [Portable Suite on itch.io](https://lang-d.itch.io/agentpulse-portable-suite) · [LobeHub MCP](https://lobehub.com/mcp/lang-d-agentpulse-office-mcp) · [Creem Storefront](https://www.creem.io/stores/chat2office)
+> **New Year 2027 Price Drop (through Jan 6, no code needed):** All-Access Pro Bundle is now **`$14.90` one-time** (tax included · extra 20% off w/ `NEWYEAR27` -> **`$11.92`**). Singles from **`$4.90`**. **[All-Access Pro Bundle (All 6 Tools + MCP)](https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk)** · [Portable Suite on itch.io](https://lang-d.itch.io/agentpulse-portable-suite) · [LobeHub MCP](https://lobehub.com/mcp/lang-d-agentpulse-office-mcp) · [Creem Storefront](https://www.creem.io/stores/chat2office)
 
 Works completely offline (even double-clicked from `file://` on a USB drive or IT-locked corporate laptop) — **no browser extension install, no server uploads, no external CDNs, no monthly SaaS subscription**.
 
@@ -43,7 +43,7 @@ node cli/agentpulse-cli.mjs types  schema.ts out_prefix
 - **SpecSnap**: [Web App](https://lang-d.github.io/specsnap/) · [Edge (Live)](https://microsoftedge.microsoft.com/addons/detail/jfaclaalhbdfppnmmooedmpfmlkheifh) · [VS Code (Live)](https://marketplace.visualstudio.com/items?itemName=agentpulsestudio.specsnap-api) · [Included in All-Access Bundle (`$14.90`)](https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk)
 - **SchemaSnap**: [Web App](https://lang-d.github.io/schemasnap/) · [Release v1.0.0 (`.vsix` / `.zip`)](https://github.com/lang-d/schemasnap/releases/tag/v1.0.0) · Firefox AMO in review · [Included in All-Access Bundle (`$14.90`)](https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk)
 - **TypeSnap**: [Web App](https://lang-d.github.io/typesnap/) · [GitHub](https://github.com/lang-d/typesnap) · [Included in All-Access Bundle (`$14.90`)](https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk)
-- **MCP Server (`io.github.lang-d/agentpulse-office-mcp` `v1.2.0`, 7 tools)**: [GitHub](https://github.com/lang-d/agentpulse-office-mcp) · [One-Click `.mcpb`](https://github.com/lang-d/agentpulse-office-mcp/releases/download/v1.2.0/agentpulse-office-mcp-1.2.0.mcpb)
+- **MCP Server (`io.github.lang-d/agentpulse-office-mcp` `v1.2.2`, 7 tools)**: [GitHub](https://github.com/lang-d/agentpulse-office-mcp) · [One-Click `.mcpb`](https://github.com/lang-d/agentpulse-office-mcp/releases/download/v1.2.2/agentpulse-office-mcp-1.2.2.mcpb)
 
 ## Privacy & Pricing
 
